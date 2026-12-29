@@ -1,0 +1,1049 @@
+id,minutes,name,hospital_id,hospital_comune
+045001,19,Aulla,045014,Pontremoli
+045002,19,Bagnone,045014,Pontremoli
+045003,12,Carrara,045010,Massa
+045004,19,Casola in Lunigiana,045007,Fivizzano
+045005,29,Comano,045007,Fivizzano
+045006,12,Filattiera,045014,Pontremoli
+045007,0,Fivizzano,045007,Fivizzano
+045008,16,Fosdinovo,011027,Sarzana
+045009,27,Licciana Nardi,045014,Pontremoli
+045010,0,Massa,045010,Massa
+045011,11,Montignoso,045010,Massa
+045012,11,Mulazzo,045014,Pontremoli
+045013,25,Podenzana,045014,Pontremoli
+045014,0,Pontremoli,045014,Pontremoli
+045015,21,Tresana,045014,Pontremoli
+045016,15,Villafranca in Lunigiana,045014,Pontremoli
+045017,26,Zeri,045014,Pontremoli
+046001,17,Altopascio,047012,Pescia
+046002,30,Bagni di Lucca,046009,Castelnuovo di Garfagnana
+046003,15,Barga,046009,Castelnuovo di Garfagnana
+046004,26,Borgo a Mozzano,046009,Castelnuovo di Garfagnana
+046005,0,Camaiore,046005,Camaiore
+046006,16,Camporgiano,046009,Castelnuovo di Garfagnana
+046007,17,Capannori,046017,Lucca
+046008,22,Careggine,046009,Castelnuovo di Garfagnana
+046009,0,Castelnuovo di Garfagnana,046009,Castelnuovo di Garfagnana
+046010,9,Castiglione di Garfagnana,046009,Castelnuovo di Garfagnana
+046011,29,Coreglia Antelminelli,046009,Castelnuovo di Garfagnana
+046013,20,Forte dei Marmi,045010,Massa
+046014,9,Fosciandora,046009,Castelnuovo di Garfagnana
+046015,14,Gallicano,046009,Castelnuovo di Garfagnana
+046017,0,Lucca,046017,Lucca
+046018,19,Massarosa,046017,Lucca
+046019,31,Minucciano,045007,Fivizzano
+046020,13,Molazzana,046009,Castelnuovo di Garfagnana
+046021,13,Montecarlo,047012,Pescia
+046022,38,Pescaglia,046017,Lucca
+046023,21,Piazza al Serchio,046009,Castelnuovo di Garfagnana
+046024,16,Pietrasanta,046005,Camaiore
+046025,6,Pieve Fosciana,046009,Castelnuovo di Garfagnana
+046026,17,Porcari,046017,Lucca
+046027,14,San Romano in Garfagnana,046009,Castelnuovo di Garfagnana
+046028,22,Seravezza,045010,Massa
+046030,30,Stazzema,045010,Massa
+046031,25,Vagli Sotto,046009,Castelnuovo di Garfagnana
+046033,17,Viareggio,046005,Camaiore
+046034,18,Villa Basilica,047012,Pescia
+046035,12,Villa Collemandina,046009,Castelnuovo di Garfagnana
+046036,27,Fabbriche di Vergemoli,046009,Castelnuovo di Garfagnana
+046037,29,Sillano Giuncugnano,046009,Castelnuovo di Garfagnana
+047002,20,Agliana,047014,Pistoia
+047003,10,Buggiano,047012,Pescia
+047005,24,Lamporecchio,048014,Empoli
+047006,28,Larciano,048014,Empoli
+047007,28,Marliana,047012,Pescia
+047008,19,Massa e Cozzile,047012,Pescia
+047009,23,Monsummano Terme,047014,Pistoia
+047010,18,Montale,047014,Pistoia
+047011,21,Montecatini-Terme,047012,Pescia
+047012,0,Pescia,047012,Pescia
+047013,19,Pieve a Nievole,047014,Pistoia
+047014,0,Pistoia,047014,Pistoia
+047016,17,Ponte Buggianese,047012,Pescia
+047017,26,Quarrata,047014,Pistoia
+047018,11,Sambuca Pistoiese,037062,Alto Reno Terme
+047020,18,Serravalle Pistoiese,047014,Pistoia
+047021,7,Uzzano,047012,Pescia
+047022,13,Chiesina Uzzanese,047012,Pescia
+047023,57,Abetone Cutigliano,036030,Pavullo nel Frignano
+047024,38,San Marcello Piteglio,047014,Pistoia
+048001,0,Bagno a Ripoli,048001,Bagno a Ripoli
+048002,22,Barberino di Mugello,048004,Borgo San Lorenzo
+048004,0,Borgo San Lorenzo,048004,Borgo San Lorenzo
+048005,18,Calenzano,100005,Prato
+048006,22,Campi Bisenzio,100005,Prato
+048008,10,Capraia e Limite,048014,Empoli
+048010,23,Castelfiorentino,048014,Empoli
+048011,18,Cerreto Guidi,048014,Empoli
+048012,18,Certaldo,052022,Poggibonsi
+048013,21,Dicomano,048004,Borgo San Lorenzo
+048014,0,Empoli,048014,Empoli
+048015,19,Fiesole,048001,Bagno a Ripoli
+048017,0,Firenze,048017,Firenze
+048018,36,Firenzuola,048004,Borgo San Lorenzo
+048019,22,Fucecchio,048014,Empoli
+048020,25,Gambassi Terme,052022,Poggibonsi
+048021,31,Greve in Chianti,048001,Bagno a Ripoli
+048022,19,Impruneta,048001,Bagno a Ripoli
+048024,25,Lastra a Signa,048014,Empoli
+048025,29,Londa,048004,Borgo San Lorenzo
+048026,43,Marradi,039010,Faenza
+048027,31,Montaione,048014,Empoli
+048028,14,Montelupo Fiorentino,048014,Empoli
+048030,24,Montespertoli,048014,Empoli
+048031,46,Palazzuolo sul Senio,037032,Imola
+048032,30,Pelago,048001,Bagno a Ripoli
+048033,22,Pontassieve,048001,Bagno a Ripoli
+048035,31,Reggello,051026,Montevarchi
+048036,22,Rignano sull'Arno,048001,Bagno a Ripoli
+048037,29,Rufina,048001,Bagno a Ripoli
+048038,21,San Casciano in Val di Pesa,052022,Poggibonsi
+048039,33,San Godenzo,048004,Borgo San Lorenzo
+048041,25,Scandicci,048017,Firenze
+048043,21,Sesto Fiorentino,100005,Prato
+048044,27,Signa,100005,Prato
+048046,16,Vaglia,048004,Borgo San Lorenzo
+048049,12,Vicchio,048004,Borgo San Lorenzo
+048050,19,Vinci,048014,Empoli
+048052,22,Figline e Incisa Valdarno,048001,Bagno a Ripoli
+048053,10,Scarperia e San Piero,048004,Borgo San Lorenzo
+048054,17,Barberino Tavarnelle,052022,Poggibonsi
+049001,12,Bibbona,049007,Cecina
+049002,24,Campiglia Marittima,049012,Piombino
+049003,29,Campo nell'Elba,049014,Portoferraio
+049004,28,Capoliveri,049014,Portoferraio
+049005,91,Capraia Isola,049009,Livorno
+049006,24,Castagneto Carducci,049007,Cecina
+049007,0,Cecina,049007,Cecina
+049008,21,Collesalvetti,050029,Pontedera
+049009,0,Livorno,049009,Livorno
+049010,41,Marciana,049014,Portoferraio
+049011,32,Marciana Marina,049014,Portoferraio
+049012,0,Piombino,049012,Piombino
+049013,29,Porto Azzurro,049014,Portoferraio
+049014,0,Portoferraio,049014,Portoferraio
+049017,13,Rosignano Marittimo,049007,Cecina
+049018,20,San Vincenzo,049007,Cecina
+049019,32,Sassetta,049007,Cecina
+049020,26,Suvereto,049012,Piombino
+049021,30,Rio,049014,Portoferraio
+050001,11,Bientina,050029,Pontedera
+050002,19,Buti,050029,Pontedera
+050003,22,Calci,050026,Pisa
+050004,8,Calcinaia,050029,Pontedera
+050005,18,Capannoli,050029,Pontedera
+050006,12,Casale Marittimo,049007,Cecina
+050008,16,Cascina,050029,Pontedera
+050009,18,Castelfranco di Sotto,050029,Pontedera
+050010,20,Castellina Marittima,049007,Cecina
+050011,28,Castelnuovo di Val di Cecina,053015,Massa Marittima
+050012,33,Chianni,050029,Pontedera
+050014,22,Fauglia,050029,Pontedera
+050015,12,Guardistallo,049007,Cecina
+050016,27,Lajatico,050039,Volterra
+050019,21,Montecatini Val di Cecina,050039,Volterra
+050020,14,Montescudaio,049007,Cecina
+050021,38,Monteverdi Marittimo,049007,Cecina
+050022,17,Montopoli in Val d'Arno,050029,Pontedera
+050023,22,Orciano Pisano,049007,Cecina
+050024,24,Palaia,050029,Pontedera
+050025,22,Peccioli,050029,Pontedera
+050026,0,Pisa,050026,Pisa
+050027,27,Pomarance,050039,Volterra
+050028,12,Ponsacco,050029,Pontedera
+050029,0,Pontedera,050029,Pontedera
+050030,13,Riparbella,049007,Cecina
+050031,18,San Giuliano Terme,050026,Pisa
+050032,19,San Miniato,048014,Empoli
+050033,19,Santa Croce sull'Arno,050029,Pontedera
+050034,25,Santa Luce,049007,Cecina
+050035,15,Santa Maria a Monte,050029,Pontedera
+050036,27,Terricciola,050029,Pontedera
+050037,21,Vecchiano,046017,Lucca
+050038,14,Vicopisano,050029,Pontedera
+050039,0,Volterra,050039,Volterra
+050040,21,Casciana Terme Lari,050029,Pontedera
+050041,18,Crespina Lorenzana,050029,Pontedera
+051001,14,Anghiari,051034,Sansepolcro
+051002,0,Arezzo,051002,Arezzo
+051003,35,Badia Tedalda,051034,Sansepolcro
+051004,0,Bibbiena,051004,Bibbiena
+051005,14,Bucine,051026,Montevarchi
+051006,17,Capolona,051002,Arezzo
+051007,28,Caprese Michelangelo,051034,Sansepolcro
+051008,8,Castel Focognano,051004,Bibbiena
+051010,18,Castel San Niccolò,051004,Bibbiena
+051011,17,Castiglion Fibocchi,051002,Arezzo
+051012,19,Castiglion Fiorentino,051017,Cortona
+051013,12,Cavriglia,051026,Montevarchi
+051014,15,Chitignano,051004,Bibbiena
+051015,25,Chiusi della Verna,051004,Bibbiena
+051016,20,Civitella in Val di Chiana,051002,Arezzo
+051017,0,Cortona,051017,Cortona
+051018,24,Foiano della Chiana,054009,Castiglione del Lago
+051020,17,Loro Ciuffenna,051026,Montevarchi
+051021,30,Lucignano,052015,Montepulciano
+051022,28,Marciano della Chiana,051002,Arezzo
+051023,28,Montemignaio,051004,Bibbiena
+051024,18,Monterchi,054013,Città di Castello
+051025,28,Monte San Savino,051002,Arezzo
+051026,0,Montevarchi,051026,Montevarchi
+051027,10,Ortignano Raggiolo,051004,Bibbiena
+051030,15,Pieve Santo Stefano,051034,Sansepolcro
+051031,13,Poppi,051004,Bibbiena
+051033,14,San Giovanni Valdarno,051026,Montevarchi
+051034,0,Sansepolcro,051034,Sansepolcro
+051035,50,Sestino,041067,Urbino
+051037,18,Subbiano,051002,Arezzo
+051038,18,Talla,051004,Bibbiena
+051039,10,Terranuova Bracciolini,051026,Montevarchi
+051040,27,Castelfranco Piandiscò,051026,Montevarchi
+051041,20,Pratovecchio Stia,051004,Bibbiena
+051042,22,Laterina Pergine Valdarno,051026,Montevarchi
+052001,0,Abbadia San Salvatore,052001,Abbadia San Salvatore
+052002,35,Asciano,052032,Siena
+052003,36,Buonconvento,052032,Siena
+052004,26,Casole d'Elsa,052022,Poggibonsi
+052005,22,Castellina in Chianti,052022,Poggibonsi
+052006,24,Castelnuovo Berardenga,052032,Siena
+052007,26,Castiglione d'Orcia,053004,Castel del Piano
+052008,33,Cetona,054009,Castiglione del Lago
+052009,15,Chianciano Terme,052015,Montepulciano
+052010,33,Chiusdino,053015,Massa Marittima
+052011,25,Chiusi,054009,Castiglione del Lago
+052012,14,Colle di Val d'Elsa,052022,Poggibonsi
+052013,26,Gaiole in Chianti,051026,Montevarchi
+052015,0,Montepulciano,052015,Montepulciano
+052016,13,Monteriggioni,052022,Poggibonsi
+052017,25,Monteroni d'Arbia,052032,Siena
+052018,38,Monticiano,053015,Massa Marittima
+052019,33,Murlo,052032,Siena
+052020,8,Piancastagnaio,052001,Abbadia San Salvatore
+052021,17,Pienza,052015,Montepulciano
+052022,0,Poggibonsi,052022,Poggibonsi
+052023,31,Radda in Chianti,051026,Montevarchi
+052024,21,Radicofani,052001,Abbadia San Salvatore
+052025,38,Radicondoli,052022,Poggibonsi
+052026,28,Rapolano Terme,052032,Siena
+052027,25,San Casciano dei Bagni,056001,Acquapendente
+052028,16,San Gimignano,052022,Poggibonsi
+052030,26,San Quirico d'Orcia,052015,Montepulciano
+052031,28,Sarteano,052015,Montepulciano
+052032,0,Siena,052032,Siena
+052033,23,Sinalunga,052015,Montepulciano
+052034,25,Sovicille,052032,Siena
+052035,15,Torrita di Siena,052015,Montepulciano
+052036,25,Trequanda,052015,Montepulciano
+052037,35,Montalcino,053004,Castel del Piano
+053001,6,Arcidosso,053004,Castel del Piano
+053002,22,Campagnatico,053011,Grosseto
+053003,24,Capalbio,053018,Orbetello
+053004,0,Castel del Piano,053004,Castel del Piano
+053005,27,Castell'Azzara,052001,Abbadia San Salvatore
+053006,24,Castiglione della Pescaia,053011,Grosseto
+053007,27,Cinigiano,053004,Castel del Piano
+053008,25,Civitella Paganico,053011,Grosseto
+053009,21,Follonica,053015,Massa Marittima
+053010,27,Gavorrano,053015,Massa Marittima
+053011,0,Grosseto,053011,Grosseto
+053012,48,Isola del Giglio,053018,Orbetello
+053013,24,Magliano in Toscana,053018,Orbetello
+053014,22,Manciano,053019,Pitigliano
+053015,0,Massa Marittima,053015,Massa Marittima
+053016,15,Monte Argentario,053018,Orbetello
+053017,23,Montieri,053015,Massa Marittima
+053018,0,Orbetello,053018,Orbetello
+053019,0,Pitigliano,053019,Pitigliano
+053020,30,Roccalbegna,053004,Castel del Piano
+053021,33,Roccastrada,053015,Massa Marittima
+053022,14,Santa Fiora,053004,Castel del Piano
+053023,35,Scansano,053011,Grosseto
+053024,25,Scarlino,053015,Massa Marittima
+053025,10,Seggiano,053004,Castel del Piano
+053026,12,Sorano,053019,Pitigliano
+053027,23,Monterotondo Marittimo,053015,Massa Marittima
+053028,33,Semproniano,053019,Pitigliano
+054001,0,Assisi,054001,Assisi
+054002,10,Bastia Umbra,054001,Assisi
+054003,19,Bettona,054001,Assisi
+054004,16,Bevagna,054018,Foligno
+054005,15,Campello sul Clitunno,054051,Spoleto
+054006,13,Cannara,054001,Assisi
+054007,22,Cascia,054035,Norcia
+054008,20,Castel Ritaldi,054051,Spoleto
+054009,0,Castiglione del Lago,054009,Castiglione del Lago
+054010,22,Cerreto di Spoleto,054035,Norcia
+054011,19,Citerna,051034,Sansepolcro
+054012,25,Città della Pieve,054009,Castiglione del Lago
+054013,0,Città di Castello,054013,Città di Castello
+054014,16,Collazzone,054052,Todi
+054015,20,Corciano,054039,Perugia
+054016,25,Costacciaro,054024,Gubbio
+054017,19,Deruta,054052,Todi
+054018,0,Foligno,054018,Foligno
+054019,22,Fossato di Vico,054024,Gubbio
+054020,14,Fratta Todina,054052,Todi
+054021,28,Giano dell'Umbria,054052,Todi
+054022,26,Gualdo Cattaneo,054018,Foligno
+054023,25,Gualdo Tadino,054024,Gubbio
+054024,0,Gubbio,054024,Gubbio
+054025,20,Lisciano Niccone,054056,Umbertide
+054026,22,Magione,054039,Perugia
+054027,17,Marsciano,054052,Todi
+054028,18,Massa Martana,054052,Todi
+054029,16,Monte Castello di Vibio,054052,Todi
+054030,19,Montefalco,054018,Foligno
+054031,40,Monteleone di Spoleto,054035,Norcia
+054032,20,Monte Santa Maria Tiberina,054013,Città di Castello
+054033,10,Montone,054056,Umbertide
+054034,23,Nocera Umbra,054018,Foligno
+054035,0,Norcia,054035,Norcia
+054036,17,Paciano,054009,Castiglione del Lago
+054037,17,Panicale,054009,Castiglione del Lago
+054038,19,Passignano sul Trasimeno,054009,Castiglione del Lago
+054039,0,Perugia,054039,Perugia
+054040,26,Piegaro,054009,Castiglione del Lago
+054041,26,Pietralunga,054056,Umbertide
+054042,39,Poggiodomo,054035,Norcia
+054043,24,Preci,054035,Norcia
+054044,8,San Giustino,051034,Sansepolcro
+054045,15,Sant'Anatolia di Narco,054051,Spoleto
+054046,17,Scheggia e Pascelupo,054024,Gubbio
+054047,16,Scheggino,054051,Spoleto
+054048,31,Sellano,054035,Norcia
+054049,22,Sigillo,054024,Gubbio
+054050,14,Spello,054001,Assisi
+054051,0,Spoleto,054051,Spoleto
+054052,0,Todi,054052,Todi
+054053,18,Torgiano,054039,Perugia
+054054,18,Trevi,054018,Foligno
+054055,17,Tuoro sul Trasimeno,054009,Castiglione del Lago
+054056,0,Umbertide,054056,Umbertide
+054057,21,Valfabbrica,054001,Assisi
+054058,18,Vallo di Nera,054051,Spoleto
+054059,16,Valtopina,054018,Foligno
+055001,18,Acquasparta,054052,Todi
+055002,21,Allerona,055023,Orvieto
+055003,21,Alviano,055004,Amelia
+055004,0,Amelia,055004,Amelia
+055005,18,Arrone,055032,Terni
+055006,24,Attigliano,055022,Narni
+055007,19,Baschi,055023,Orvieto
+055008,22,Calvi dell'Umbria,055022,Narni
+055009,15,Castel Giorgio,056001,Acquapendente
+055010,16,Castel Viscardo,055023,Orvieto
+055011,27,Fabro,055023,Orvieto
+055012,22,Ferentillo,055032,Terni
+055013,29,Ficulle,055023,Orvieto
+055014,20,Giove,055004,Amelia
+055015,24,Guardea,055004,Amelia
+055016,17,Lugnano in Teverina,055004,Amelia
+055017,22,Montecastrilli,055032,Terni
+055018,30,Montecchio,055023,Orvieto
+055019,21,Montefranco,055032,Terni
+055020,36,Montegabbione,055023,Orvieto
+055021,34,Monteleone d'Orvieto,054009,Castiglione del Lago
+055022,0,Narni,055022,Narni
+055023,0,Orvieto,055023,Orvieto
+055024,18,Otricoli,055022,Narni
+055025,37,Parrano,055023,Orvieto
+055026,19,Penna in Teverina,055004,Amelia
+055027,30,Polino,055032,Terni
+055028,11,Porano,055023,Orvieto
+055029,16,San Gemini,055032,Terni
+055030,30,San Venanzo,054052,Todi
+055031,15,Stroncone,055032,Terni
+055032,0,Terni,055032,Terni
+055033,22,Avigliano Umbro,054052,Todi
+056001,0,Acquapendente,056001,Acquapendente
+056002,32,Arlena di Castro,056050,Tarquinia
+056003,23,Bagnoregio,055023,Orvieto
+056004,31,Barbarano Romano,056050,Tarquinia
+056005,28,Bassano Romano,058013,Bracciano
+056006,20,Bassano in Teverina,056059,Viterbo
+056007,27,Blera,056059,Viterbo
+056008,21,Bolsena,056001,Acquapendente
+056009,21,Bomarzo,056059,Viterbo
+056010,17,Calcata,056021,Civita Castellana
+056011,19,Canepina,056059,Viterbo
+056012,34,Canino,056050,Tarquinia
+056013,27,Capodimonte,056059,Viterbo
+056014,29,Capranica,056059,Viterbo
+056015,24,Caprarola,056059,Viterbo
+056016,19,Carbognano,056021,Civita Castellana
+056017,10,Castel Sant'Elia,056021,Civita Castellana
+056018,23,Castiglione in Teverina,055023,Orvieto
+056019,22,Celleno,056059,Viterbo
+056020,32,Cellere,053019,Pitigliano
+056021,0,Civita Castellana,056021,Civita Castellana
+056022,29,Civitella d'Agliano,055023,Orvieto
+056023,13,Corchiano,056021,Civita Castellana
+056024,15,Fabrica di Roma,056021,Civita Castellana
+056025,14,Faleria,056021,Civita Castellana
+056026,22,Farnese,053019,Pitigliano
+056027,21,Gallese,056021,Civita Castellana
+056028,19,Gradoli,056001,Acquapendente
+056029,31,Graffignano,055023,Orvieto
+056030,14,Grotte di Castro,056001,Acquapendente
+056031,27,Ischia di Castro,053019,Pitigliano
+056032,19,Latera,053019,Pitigliano
+056033,20,Lubriano,055023,Orvieto
+056034,25,Marta,056059,Viterbo
+056035,22,Montalto di Castro,056050,Tarquinia
+056036,24,Montefiascone,056059,Viterbo
+056037,14,Monte Romano,056050,Tarquinia
+056038,22,Monterosi,056021,Civita Castellana
+056039,14,Nepi,056021,Civita Castellana
+056040,11,Onano,056001,Acquapendente
+056041,17,Oriolo Romano,058013,Bracciano
+056042,20,Orte,055022,Narni
+056043,30,Piansano,053019,Pitigliano
+056044,9,Proceno,056001,Acquapendente
+056045,26,Ronciglione,056059,Viterbo
+056046,25,Villa San Giovanni in Tuscia,056059,Viterbo
+056047,10,San Lorenzo Nuovo,056001,Acquapendente
+056048,22,Soriano nel Cimino,056059,Viterbo
+056049,24,Sutri,058013,Bracciano
+056050,0,Tarquinia,056050,Tarquinia
+056051,35,Tessennano,053019,Pitigliano
+056052,22,Tuscania,056059,Viterbo
+056053,24,Valentano,053019,Pitigliano
+056054,21,Vallerano,056059,Viterbo
+056055,28,Vasanello,056021,Civita Castellana
+056056,26,Vejano,058013,Bracciano
+056057,16,Vetralla,056059,Viterbo
+056058,22,Vignanello,056021,Civita Castellana
+056059,0,Viterbo,056059,Viterbo
+056060,14,Vitorchiano,056059,Viterbo
+057001,35,Accumoli,054035,Norcia
+057002,40,Amatrice,054035,Norcia
+057003,22,Antrodoco,057059,Rieti
+057004,45,Ascrea,057059,Rieti
+057005,19,Belmonte in Sabina,057059,Rieti
+057006,38,Borbona,057059,Rieti
+057007,23,Borgorose,066006,Avezzano
+057008,20,Borgo Velino,057059,Rieti
+057009,16,Cantalice,057059,Rieti
+057010,34,Cantalupo in Sabina,056021,Civita Castellana
+057011,27,Casaprota,057059,Rieti
+057012,38,Casperia,056021,Civita Castellana
+057013,39,Castel di Tora,057059,Rieti
+057014,34,Castelnuovo di Farfa,057059,Rieti
+057015,16,Castel Sant'Angelo,057059,Rieti
+057016,10,Cittaducale,057059,Rieti
+057017,37,Cittareale,054035,Norcia
+057018,46,Collalto Sabino,058103,Subiaco
+057019,34,Colle di Tora,057059,Rieti
+057020,52,Collegiove,058103,Subiaco
+057021,25,Collevecchio,056021,Civita Castellana
+057022,19,Colli sul Velino,055032,Terni
+057023,20,Concerviano,057059,Rieti
+057024,26,Configni,055022,Narni
+057025,13,Contigliano,057059,Rieti
+057026,32,Cottanello,057059,Rieti
+057027,36,Fara in Sabina,058065,Monterotondo
+057028,30,Fiamignano,057059,Rieti
+057029,28,Forano,056021,Civita Castellana
+057030,28,Frasso Sabino,057059,Rieti
+057031,15,Greccio,057059,Rieti
+057032,24,Labro,055032,Terni
+057033,44,Leonessa,057059,Rieti
+057034,34,Longone Sabino,057059,Rieti
+057035,19,Magliano Sabina,056021,Civita Castellana
+057036,55,Marcetelli,057059,Rieti
+057037,35,Micigliano,057059,Rieti
+057038,39,Mompeo,057059,Rieti
+057039,36,Montasola,057059,Rieti
+057040,28,Montebuono,055022,Narni
+057041,27,Monteleone Sabino,057059,Rieti
+057042,27,Montenero Sabino,057059,Rieti
+057043,23,Monte San Giovanni in Sabina,057059,Rieti
+057044,36,Montopoli di Sabina,058065,Monterotondo
+057045,23,Morro Reatino,057059,Rieti
+057046,46,Nespolo,058103,Subiaco
+057047,43,Orvinio,057059,Rieti
+057048,45,Paganico Sabino,058103,Subiaco
+057049,32,Pescorocchiano,066006,Avezzano
+057050,24,Petrella Salto,057059,Rieti
+057051,19,Poggio Bustone,057059,Rieti
+057052,38,Poggio Catino,057059,Rieti
+057053,39,Poggio Mirteto,058065,Monterotondo
+057054,29,Poggio Moiano,057059,Rieti
+057055,29,Poggio Nativo,057059,Rieti
+057056,21,Poggio San Lorenzo,057059,Rieti
+057057,34,Posta,057059,Rieti
+057058,42,Pozzaglia Sabina,057059,Rieti
+057059,0,Rieti,057059,Rieti
+057060,20,Rivodutri,057059,Rieti
+057061,43,Roccantica,056021,Civita Castellana
+057062,22,Rocca Sinibalda,057059,Rieti
+057063,41,Salisano,057059,Rieti
+057064,36,Scandriglia,057059,Rieti
+057065,29,Selci,056021,Civita Castellana
+057066,28,Stimigliano,056021,Civita Castellana
+057067,32,Tarano,056021,Civita Castellana
+057068,34,Toffia,057059,Rieti
+057069,22,Torricella in Sabina,057059,Rieti
+057070,32,Torri in Sabina,056021,Civita Castellana
+057071,39,Turania,058103,Subiaco
+057072,36,Vacone,055022,Narni
+057073,38,Varco Sabino,057059,Rieti
+058001,12,Affile,058103,Subiaco
+058002,14,Agosta,058103,Subiaco
+058003,5,Albano Laziale,058009,Ariccia
+058004,22,Allumiere,058032,Civitavecchia
+058005,14,Anguillara Sabazia,058013,Bracciano
+058006,24,Anticoli Corrado,058103,Subiaco
+058007,0,Anzio,058007,Anzio
+058008,13,Arcinazzo Romano,058103,Subiaco
+058009,0,Ariccia,058009,Ariccia
+058010,20,Arsoli,058103,Subiaco
+058011,14,Artena,058034,Colleferro
+058012,20,Bellegra,058103,Subiaco
+058013,0,Bracciano,058013,Bracciano
+058014,35,Camerata Nuova,058103,Subiaco
+058015,30,Campagnano di Roma,056021,Civita Castellana
+058016,17,Canale Monterano,058013,Bracciano
+058017,16,Canterano,058103,Subiaco
+058018,19,Capena,058065,Monterotondo
+058019,22,Capranica Prenestina,058074,Palestrina
+058020,24,Carpineto Romano,058034,Colleferro
+058021,26,Casape,058104,Tivoli
+058022,11,Castel Gandolfo,058009,Ariccia
+058023,17,Castel Madama,058104,Tivoli
+058024,21,Castelnuovo di Porto,058065,Monterotondo
+058025,12,Castel San Pietro Romano,058074,Palestrina
+058026,11,Cave,058074,Palestrina
+058027,26,Cerreto Laziale,058104,Tivoli
+058028,22,Cervara di Roma,058103,Subiaco
+058029,18,Cerveteri,058013,Bracciano
+058030,23,Ciciliano,058104,Tivoli
+058031,28,Cineto Romano,058103,Subiaco
+058032,0,Civitavecchia,058032,Civitavecchia
+058033,26,Civitella San Paolo,056021,Civita Castellana
+058034,0,Colleferro,058034,Colleferro
+058035,18,Colonna,058039,Frascati
+058036,24,Fiano Romano,058065,Monterotondo
+058037,34,Filacciano,056021,Civita Castellana
+058038,35,Formello,058013,Bracciano
+058039,0,Frascati,058039,Frascati
+058040,16,Gallicano nel Lazio,058074,Palestrina
+058041,13,Gavignano,058034,Colleferro
+058042,18,Genazzano,058074,Palestrina
+058043,8,Genzano di Roma,058009,Ariccia
+058044,27,Gerano,058103,Subiaco
+058045,26,Gorga,058034,Colleferro
+058046,7,Grottaferrata,058039,Frascati
+058047,26,Guidonia Montecelio,058065,Monterotondo
+058048,20,Jenne,058103,Subiaco
+058049,16,Labico,058074,Palestrina
+058050,13,Lanuvio,058111,Velletri
+058051,28,Licenza,058104,Tivoli
+058052,26,Magliano Romano,056021,Civita Castellana
+058053,24,Mandela,058104,Tivoli
+058054,13,Manziana,058013,Bracciano
+058055,18,Marano Equo,058103,Subiaco
+058056,21,Marcellina,058104,Tivoli
+058057,16,Marino,058009,Ariccia
+058058,24,Mazzano Romano,056021,Civita Castellana
+058059,16,Mentana,058065,Monterotondo
+058060,14,Monte Compatri,058039,Frascati
+058061,39,Monteflavio,058065,Monterotondo
+058062,15,Montelanico,058034,Colleferro
+058063,27,Montelibretti,058065,Monterotondo
+058064,10,Monte Porzio Catone,058039,Frascati
+058065,0,Monterotondo,058065,Monterotondo
+058066,37,Montorio Romano,058065,Monterotondo
+058067,31,Moricone,058065,Monterotondo
+058068,26,Morlupo,058065,Monterotondo
+058069,32,Nazzano,056021,Civita Castellana
+058070,14,Nemi,058009,Ariccia
+058071,34,Nerola,058065,Monterotondo
+058072,9,Nettuno,058007,Anzio
+058073,24,Olevano Romano,058103,Subiaco
+058074,0,Palestrina,058074,Palestrina
+058075,27,Palombara Sabina,058065,Monterotondo
+058076,33,Percile,058104,Tivoli
+058077,29,Pisoniano,058104,Tivoli
+058078,21,Poli,058074,Palestrina
+058079,0,Pomezia,058079,Pomezia
+058080,30,Ponzano Romano,056021,Civita Castellana
+058081,20,Riano,058065,Monterotondo
+058082,16,Rignano Flaminio,056021,Civita Castellana
+058083,27,Riofreddo,058103,Subiaco
+058084,19,Rocca Canterano,058103,Subiaco
+058085,25,Rocca di Cave,058074,Palestrina
+058086,12,Rocca di Papa,058009,Ariccia
+058087,26,Roccagiovine,058104,Tivoli
+058088,19,Rocca Priora,058039,Frascati
+058089,18,Rocca Santo Stefano,058103,Subiaco
+058090,16,Roiate,058103,Subiaco
+058091,0,Roma,058091,Roma
+058092,23,Roviano,058103,Subiaco
+058093,36,Sacrofano,056021,Civita Castellana
+058094,23,Sambuci,058104,Tivoli
+058095,24,San Gregorio da Sassola,058104,Tivoli
+058096,20,San Polo dei Cavalieri,058104,Tivoli
+058097,17,Santa Marinella,058032,Civitavecchia
+058098,23,Sant'Angelo Romano,058065,Monterotondo
+058099,20,Sant'Oreste,056021,Civita Castellana
+058100,28,San Vito Romano,058074,Palestrina
+058101,30,Saracinesco,058104,Tivoli
+058102,10,Segni,058034,Colleferro
+058103,0,Subiaco,058103,Subiaco
+058104,0,Tivoli,058104,Tivoli
+058105,26,Tolfa,058032,Civitavecchia
+058106,33,Torrita Tiberina,056021,Civita Castellana
+058107,14,Trevignano Romano,058013,Bracciano
+058108,40,Vallepietra,058103,Subiaco
+058109,34,Vallinfreda,058103,Subiaco
+058110,13,Valmontone,058074,Palestrina
+058111,0,Velletri,058111,Velletri
+058112,20,Vicovaro,058104,Tivoli
+058113,34,Vivaro Romano,058103,Subiaco
+058114,17,Zagarolo,058074,Palestrina
+058115,15,Lariano,058111,Velletri
+058116,27,Ladispoli,058013,Bracciano
+058117,14,Ardea,058079,Pomezia
+058118,25,Ciampino,058039,Frascati
+058119,20,San Cesareo,058039,Frascati
+058120,36,Fiumicino,058079,Pomezia
+058122,25,Fonte Nuova,058065,Monterotondo
+059001,0,Aprilia,059001,Aprilia
+059002,34,Bassiano,059011,Latina
+059003,29,Campodimele,059007,Fondi
+059004,21,Castelforte,061088,Sessa Aurunca
+059005,20,Cisterna di Latina,058111,Velletri
+059006,28,Cori,058111,Velletri
+059007,0,Fondi,059007,Fondi
+059008,0,Formia,059008,Formia
+059009,13,Gaeta,059008,Formia
+059010,12,Itri,059008,Formia
+059011,0,Latina,059011,Latina
+059012,16,Lenola,059007,Fondi
+059013,35,Maenza,059032,Terracina
+059014,21,Minturno,059008,Formia
+059015,15,Monte San Biagio,059007,Fondi
+059016,32,Norma,059011,Latina
+059017,25,Pontinia,059011,Latina
+059018,79,Ponza,059032,Terracina
+059019,29,Priverno,059032,Terracina
+059020,27,Prossedi,060038,Frosinone
+059021,35,Roccagorga,059032,Terracina
+059022,26,Rocca Massima,058034,Colleferro
+059023,29,Roccasecca dei Volsci,059032,Terracina
+059024,24,Sabaudia,059032,Terracina
+059025,25,San Felice Circeo,059032,Terracina
+059026,22,Santi Cosma e Damiano,061088,Sessa Aurunca
+059027,30,Sermoneta,059011,Latina
+059028,34,Sezze,059011,Latina
+059029,27,Sonnino,059032,Terracina
+059030,18,Sperlonga,059007,Fondi
+059031,20,Spigno Saturnia,059008,Formia
+059032,0,Terracina,059032,Terracina
+059033,76,Ventotene,059008,Formia
+060001,35,Acquafondata,060019,Cassino
+060002,26,Acuto,058034,Colleferro
+060003,0,Alatri,060003,Alatri
+060004,17,Alvito,060074,Sora
+060005,35,Amaseno,060038,Frosinone
+060006,26,Anagni,058034,Colleferro
+060007,19,Aquino,060019,Cassino
+060008,30,Arce,060038,Frosinone
+060009,14,Arnara,060038,Frosinone
+060010,16,Arpino,060074,Sora
+060011,19,Atina,060019,Cassino
+060012,27,Ausonia,060019,Cassino
+060013,15,Belmonte Castello,060019,Cassino
+060014,24,Boville Ernica,060038,Frosinone
+060015,7,Broccostella,060074,Sora
+060016,14,Campoli Appennino,060074,Sora
+060017,23,Casalattico,060074,Sora
+060018,20,Casalvieri,060074,Sora
+060019,0,Cassino,060019,Cassino
+060020,13,Castelliri,060074,Sora
+060021,25,Castelnuovo Parano,060019,Cassino
+060022,22,Castrocielo,060019,Cassino
+060023,30,Castro dei Volsci,060038,Frosinone
+060024,16,Ceccano,060038,Frosinone
+060025,24,Ceprano,060038,Frosinone
+060026,14,Cervaro,060019,Cassino
+060027,28,Colfelice,060019,Cassino
+060028,13,Collepardo,060003,Alatri
+060029,34,Colle San Magno,060019,Cassino
+060030,30,Coreno Ausonio,059008,Formia
+060031,28,Esperia,060019,Cassino
+060032,32,Falvaterra,060038,Frosinone
+060033,19,Ferentino,060003,Alatri
+060034,44,Filettino,058103,Subiaco
+060035,24,Fiuggi,060003,Alatri
+060036,25,Fontana Liri,060074,Sora
+060037,15,Fontechiari,060074,Sora
+060038,0,Frosinone,060038,Frosinone
+060039,13,Fumone,060003,Alatri
+060040,25,Gallinaro,060019,Cassino
+060041,24,Giuliano di Roma,060038,Frosinone
+060042,14,Guarcino,060003,Alatri
+060043,14,Isola del Liri,060074,Sora
+060044,20,Monte San Giovanni Campano,060074,Sora
+060045,28,Morolo,060038,Frosinone
+060046,18,Paliano,058034,Colleferro
+060047,31,Pastena,059007,Fondi
+060048,22,Patrica,060038,Frosinone
+060049,12,Pescosolido,060074,Sora
+060050,32,Picinisco,060019,Cassino
+060051,28,Pico,059007,Fondi
+060052,15,Piedimonte San Germano,060019,Cassino
+060053,27,Piglio,058034,Colleferro
+060054,15,Pignataro Interamna,060019,Cassino
+060055,18,Pofi,060038,Frosinone
+060056,25,Pontecorvo,060019,Cassino
+060057,16,Posta Fibreno,060074,Sora
+060058,15,Ripi,060038,Frosinone
+060059,36,Rocca d'Arce,060038,Frosinone
+060060,27,Roccasecca,060019,Cassino
+060061,39,San Biagio Saracinisco,060019,Cassino
+060062,25,San Donato Val di Comino,060074,Sora
+060063,19,San Giorgio a Liri,060019,Cassino
+060064,30,San Giovanni Incarico,060038,Frosinone
+060065,22,Sant'Ambrogio sul Garigliano,060019,Cassino
+060066,23,Sant'Andrea del Garigliano,060019,Cassino
+060067,18,Sant'Apollinare,060019,Cassino
+060068,10,Sant'Elia Fiumerapido,060019,Cassino
+060069,32,Santopadre,060074,Sora
+060070,19,San Vittore del Lazio,060019,Cassino
+060071,26,Serrone,058103,Subiaco
+060072,31,Settefrati,060019,Cassino
+060073,24,Sgurgola,058034,Colleferro
+060074,0,Sora,060074,Sora
+060075,23,Strangolagalli,060038,Frosinone
+060076,26,Supino,060038,Frosinone
+060077,29,Terelle,060019,Cassino
+060078,21,Torre Cajetani,060003,Alatri
+060079,14,Torrice,060038,Frosinone
+060080,33,Trevi nel Lazio,058103,Subiaco
+060081,17,Trivigliano,060003,Alatri
+060082,30,Vallecorsa,059007,Fondi
+060083,27,Vallemaio,060019,Cassino
+060084,23,Vallerotonda,060019,Cassino
+060085,20,Veroli,060003,Alatri
+060086,13,Vicalvi,060074,Sora
+060087,14,Vico nel Lazio,060003,Alatri
+060088,23,Villa Latina,060019,Cassino
+060089,16,Villa Santa Lucia,060019,Cassino
+060090,29,Villa Santo Stefano,060038,Frosinone
+060091,39,Viticuso,060019,Cassino
+066001,25,Acciano,068033,Popoli Terme
+066002,24,Aielli,066006,Avezzano
+066003,11,Alfedena,066028,Castel di Sangro
+066004,20,Anversa degli Abruzzi,066098,Sulmona
+066005,15,Ateleta,066028,Castel di Sangro
+066006,0,Avezzano,066006,Avezzano
+066007,17,Balsorano,060074,Sora
+066008,27,Barete,066049,L'Aquila
+066009,23,Barisciano,066049,L'Aquila
+066010,27,Barrea,066028,Castel di Sangro
+066011,40,Bisegna,066006,Avezzano
+066012,14,Bugnara,066098,Sulmona
+066013,33,Cagnano Amiterno,066049,L'Aquila
+066014,36,Calascio,068033,Popoli Terme
+066015,27,Campo di Giove,066098,Sulmona
+066016,58,Campotosto,067041,Teramo
+066017,17,Canistro,066006,Avezzano
+066018,19,Cansano,066098,Sulmona
+066019,19,Capestrano,068033,Popoli Terme
+066020,11,Capistrello,066006,Avezzano
+066021,42,Capitignano,066049,L'Aquila
+066022,24,Caporciano,068033,Popoli Terme
+066023,30,Cappadocia,066006,Avezzano
+066024,28,Carapelle Calvisio,068033,Popoli Terme
+066025,31,Carsoli,058104,Tivoli
+066026,43,Castel del Monte,068033,Popoli Terme
+066027,27,Castel di Ieri,068033,Popoli Terme
+066028,0,Castel di Sangro,066028,Castel di Sangro
+066029,19,Castellafiume,066006,Avezzano
+066030,32,Castelvecchio Calvisio,068033,Popoli Terme
+066031,25,Castelvecchio Subequo,068033,Popoli Terme
+066032,18,Celano,066006,Avezzano
+066033,21,Cerchio,066006,Avezzano
+066034,30,Civita d'Antino,066006,Avezzano
+066035,38,Civitella Alfedena,066028,Castel di Sangro
+066036,16,Civitella Roveto,066006,Avezzano
+066037,26,Cocullo,066098,Sulmona
+066038,24,Collarmele,066006,Avezzano
+066039,25,Collelongo,066006,Avezzano
+066040,18,Collepietro,068033,Popoli Terme
+066041,9,Corfinio,068033,Popoli Terme
+066042,27,Fagnano Alto,066049,L'Aquila
+066043,30,Fontecchio,066049,L'Aquila
+066044,18,Fossa,066049,L'Aquila
+066045,31,Gagliano Aterno,068033,Popoli Terme
+066046,27,Gioia dei Marsi,066006,Avezzano
+066047,22,Goriano Sicoli,068033,Popoli Terme
+066048,12,Introdacqua,066098,Sulmona
+066049,0,L'Aquila,066049,L'Aquila
+066050,31,Lecce nei Marsi,066006,Avezzano
+066051,12,Luco dei Marsi,066006,Avezzano
+066052,27,Lucoli,066049,L'Aquila
+066053,14,Magliano de' Marsi,066006,Avezzano
+066054,15,Massa d'Albe,066006,Avezzano
+066055,25,Molina Aterno,068033,Popoli Terme
+066056,39,Montereale,066049,L'Aquila
+066057,20,Morino,066006,Avezzano
+066058,18,Navelli,068033,Popoli Terme
+066059,20,Ocre,066049,L'Aquila
+066060,24,Ofena,068033,Popoli Terme
+066061,50,Opi,066028,Castel di Sangro
+066062,30,Oricola,058103,Subiaco
+066063,28,Ortona dei Marsi,066006,Avezzano
+066064,25,Ortucchio,066006,Avezzano
+066065,29,Ovindoli,066006,Avezzano
+066066,14,Pacentro,066098,Sulmona
+066067,33,Pereto,058103,Subiaco
+066068,53,Pescasseroli,066028,Castel di Sangro
+066069,24,Pescina,066006,Avezzano
+066070,20,Pescocostanzo,066028,Castel di Sangro
+066071,15,Pettorano sul Gizio,066098,Sulmona
+066072,24,Pizzoli,066049,L'Aquila
+066073,19,Poggio Picenze,066049,L'Aquila
+066074,29,Prata d'Ansidonia,066049,L'Aquila
+066075,12,Pratola Peligna,066098,Sulmona
+066076,18,Prezza,066098,Sulmona
+066077,13,Raiano,068033,Popoli Terme
+066078,18,Rivisondoli,066028,Castel di Sangro
+066079,10,Roccacasale,068033,Popoli Terme
+066080,32,Rocca di Botte,058103,Subiaco
+066081,34,Rocca di Cambio,066049,L'Aquila
+066082,34,Rocca di Mezzo,066049,L'Aquila
+066083,20,Rocca Pia,066098,Sulmona
+066084,13,Roccaraso,066028,Castel di Sangro
+066085,20,San Benedetto dei Marsi,066006,Avezzano
+066086,16,San Benedetto in Perillis,068033,Popoli Terme
+066087,22,San Demetrio ne' Vestini,066049,L'Aquila
+066088,25,San Pio delle Camere,068033,Popoli Terme
+066089,28,Sante Marie,066006,Avezzano
+066090,21,Sant'Eusanio Forconese,066049,L'Aquila
+066091,34,Santo Stefano di Sessanio,066049,L'Aquila
+066092,18,San Vincenzo Valle Roveto,060074,Sora
+066093,43,Scanno,066098,Sulmona
+066094,15,Scontrone,066028,Castel di Sangro
+066095,24,Scoppito,066049,L'Aquila
+066096,14,Scurcola Marsicana,066006,Avezzano
+066097,33,Secinaro,068033,Popoli Terme
+066098,0,Sulmona,066098,Sulmona
+066099,22,Tagliacozzo,066006,Avezzano
+066100,37,Tione degli Abruzzi,066049,L'Aquila
+066101,28,Tornimparte,066049,L'Aquila
+066102,17,Trasacco,066006,Avezzano
+066103,35,Villalago,066098,Sulmona
+066104,31,Villa Santa Lucia degli Abruzzi,068033,Popoli Terme
+066105,23,Villa Sant'Angelo,066049,L'Aquila
+066106,32,Villavallelonga,066006,Avezzano
+066107,36,Villetta Barrea,066028,Castel di Sangro
+066108,9,Vittorito,068033,Popoli Terme
+067001,17,Alba Adriatica,067025,Giulianova
+067002,12,Ancarano,067039,Sant'Omero
+067003,35,Arsita,068027,Penne
+067004,0,Atri,067004,Atri
+067005,19,Basciano,067041,Teramo
+067006,9,Bellante,067039,Sant'Omero
+067007,30,Bisenti,068027,Penne
+067008,18,Campli,067041,Teramo
+067009,23,Canzano,067041,Teramo
+067010,28,Castel Castagna,067041,Teramo
+067011,17,Castellalto,067041,Teramo
+067012,38,Castelli,067041,Teramo
+067013,24,Castiglione Messer Raimondo,068027,Penne
+067014,20,Castilenti,067004,Atri
+067015,21,Cellino Attanasio,067004,Atri
+067016,25,Cermignano,067041,Teramo
+067017,21,Civitella del Tronto,067039,Sant'Omero
+067018,22,Colledara,067041,Teramo
+067019,15,Colonnella,044066,San Benedetto del Tronto
+067020,14,Controguerra,067039,Sant'Omero
+067021,11,Corropoli,067039,Sant'Omero
+067022,39,Cortino,067041,Teramo
+067023,40,Crognaleto,067041,Teramo
+067024,36,Fano Adriano,067041,Teramo
+067025,0,Giulianova,067025,Giulianova
+067026,25,Isola del Gran Sasso d'Italia,067041,Teramo
+067027,23,Montefino,067004,Atri
+067028,17,Montorio al Vomano,067041,Teramo
+067029,20,Morro d'Oro,067025,Giulianova
+067030,10,Mosciano Sant'Angelo,067025,Giulianova
+067031,8,Nereto,067039,Sant'Omero
+067032,20,Notaresco,067025,Giulianova
+067033,20,Penna Sant'Andrea,067041,Teramo
+067034,39,Pietracamela,067041,Teramo
+067035,14,Pineto,067004,Atri
+067036,36,Rocca Santa Maria,067041,Teramo
+067037,16,Roseto degli Abruzzi,067025,Giulianova
+067038,11,Sant'Egidio alla Vibrata,067039,Sant'Omero
+067039,0,Sant'Omero,067039,Sant'Omero
+067040,17,Silvi,067004,Atri
+067041,0,Teramo,067041,Teramo
+067042,11,Torano Nuovo,067039,Sant'Omero
+067043,12,Torricella Sicura,067041,Teramo
+067044,14,Tortoreto,067025,Giulianova
+067045,24,Tossicia,067041,Teramo
+067046,29,Valle Castellana,044007,Ascoli Piceno
+067047,14,Martinsicuro,044066,San Benedetto del Tronto
+068001,32,Abbateggio,068033,Popoli Terme
+068002,27,Alanno,068033,Popoli Terme
+068003,20,Bolognano,068033,Popoli Terme
+068004,41,Brittoli,069022,Chieti
+068005,12,Bussi sul Tirino,068033,Popoli Terme
+068006,17,Cappelle sul Tavo,068028,Pescara
+068007,41,Caramanico Terme,068033,Popoli Terme
+068008,39,Carpineto della Nora,068027,Penne
+068009,20,Castiglione a Casauria,068033,Popoli Terme
+068010,30,Catignano,068027,Penne
+068011,19,Cepagatti,069022,Chieti
+068012,27,Città Sant'Angelo,068027,Penne
+068013,35,Civitaquana,069022,Chieti
+068014,28,Civitella Casanova,068027,Penne
+068015,15,Collecorvino,068027,Penne
+068016,32,Corvara,068033,Popoli Terme
+068017,32,Cugnoli,069022,Chieti
+068018,20,Elice,068027,Penne
+068019,20,Farindola,068027,Penne
+068020,28,Lettomanoppello,068033,Popoli Terme
+068021,13,Loreto Aprutino,068027,Penne
+068022,26,Manoppello,069022,Chieti
+068023,15,Montebello di Bertona,068027,Penne
+068024,19,Montesilvano,068028,Pescara
+068025,22,Moscufo,068028,Pescara
+068026,27,Nocciano,069022,Chieti
+068027,0,Penne,068027,Penne
+068028,0,Pescara,068028,Pescara
+068029,27,Pescosansonesco,068033,Popoli Terme
+068030,23,Pianella,068028,Pescara
+068031,14,Picciano,068027,Penne
+068032,28,Pietranico,068033,Popoli Terme
+068033,0,Popoli Terme,068033,Popoli Terme
+068034,34,Roccamorice,068033,Popoli Terme
+068035,21,Rosciano,069022,Chieti
+068036,28,Salle,068033,Popoli Terme
+068037,47,Sant'Eufemia a Maiella,068033,Popoli Terme
+068038,27,San Valentino in Abruzzo Citeriore,068033,Popoli Terme
+068039,22,Scafa,068033,Popoli Terme
+068040,28,Serramonacesca,069022,Chieti
+068041,13,Spoltore,068028,Pescara
+068042,13,Tocco da Casauria,068033,Popoli Terme
+068043,16,Torre de' Passeri,068033,Popoli Terme
+068044,25,Turrivalignani,068033,Popoli Terme
+068045,37,Vicoli,069022,Chieti
+068046,28,Villa Celiera,068027,Penne
+069001,23,Altino,069005,Atessa
+069002,21,Archi,069005,Atessa
+069003,31,Ari,069022,Chieti
+069004,19,Arielli,069046,Lanciano
+069005,0,Atessa,069005,Atessa
+069006,27,Bomba,069005,Atessa
+069007,30,Borrello,094002,Agnone
+069008,17,Bucchianico,069022,Chieti
+069009,39,Montebello sul Sangro,069005,Atessa
+069010,22,Canosa Sannita,069058,Ortona
+069011,28,Carpineto Sinello,069005,Atessa
+069012,42,Carunchio,069099,Vasto
+069013,26,Casacanditella,069022,Chieti
+069014,18,Casalanguida,069005,Atessa
+069015,21,Casalbordino,069099,Vasto
+069016,19,Casalincontrada,069022,Chieti
+069017,27,Casoli,069005,Atessa
+069018,12,Castel Frentano,069046,Lanciano
+069019,39,Castelguidone,094002,Agnone
+069020,27,Castiglione Messer Marino,094002,Agnone
+069021,38,Celenza sul Trigno,069099,Vasto
+069022,0,Chieti,069022,Chieti
+069023,41,Civitaluparella,066028,Castel di Sangro
+069024,39,Civitella Messer Raimondo,069005,Atessa
+069025,51,Colledimacine,066028,Castel di Sangro
+069026,25,Colledimezzo,069005,Atessa
+069027,20,Crecchio,069058,Ortona
+069028,10,Cupello,069099,Vasto
+069029,29,Dogliola,069099,Vasto
+069030,21,Fara Filiorum Petri,069022,Chieti
+069031,37,Fara San Martino,069005,Atessa
+069032,26,Filetto,069046,Lanciano
+069033,15,Fossacesia,069046,Lanciano
+069034,49,Fraine,069099,Vasto
+069035,17,Francavilla al Mare,068028,Pescara
+069036,27,Fresagrandinaria,069099,Vasto
+069037,9,Frisa,069046,Lanciano
+069038,30,Furci,069099,Vasto
+069039,31,Gamberale,066028,Castel di Sangro
+069040,39,Gessopalena,069005,Atessa
+069041,27,Gissi,069099,Vasto
+069042,28,Giuliano Teatino,069058,Ortona
+069043,27,Guardiagrele,069022,Chieti
+069044,31,Guilmi,069005,Atessa
+069045,46,Lama dei Peligni,066028,Castel di Sangro
+069046,0,Lanciano,069046,Lanciano
+069047,24,Lentella,069099,Vasto
+069048,40,Lettopalena,066028,Castel di Sangro
+069049,41,Liscia,069099,Vasto
+069050,20,Miglianico,069058,Ortona
+069051,34,Montazzoli,069005,Atessa
+069052,32,Monteferrante,069005,Atessa
+069053,45,Montelapiano,069005,Atessa
+069054,52,Montenerodomo,066028,Castel di Sangro
+069055,12,Monteodorisio,069099,Vasto
+069056,11,Mozzagrogna,069046,Lanciano
+069057,19,Orsogna,069046,Lanciano
+069058,0,Ortona,069058,Ortona
+069059,18,Paglieta,069005,Atessa
+069060,35,Palena,066028,Castel di Sangro
+069061,39,Palmoli,069099,Vasto
+069062,34,Palombaro,069005,Atessa
+069063,32,Pennadomo,069005,Atessa
+069064,34,Pennapiedimonte,069022,Chieti
+069065,17,Perano,069005,Atessa
+069066,29,Pizzoferrato,066028,Castel di Sangro
+069067,13,Poggiofiorito,069046,Lanciano
+069068,20,Pollutri,069099,Vasto
+069069,27,Pretoro,069022,Chieti
+069070,30,Quadri,066028,Castel di Sangro
+069071,26,Rapino,069022,Chieti
+069072,16,Ripa Teatina,069022,Chieti
+069073,24,Roccamontepiano,069022,Chieti
+069074,14,Rocca San Giovanni,069046,Lanciano
+069075,30,Roccascalegna,069005,Atessa
+069076,44,Roccaspinalveti,069005,Atessa
+069077,27,Roio del Sangro,094002,Agnone
+069078,21,Rosello,094002,Agnone
+069079,35,San Buono,069099,Vasto
+069080,35,San Giovanni Lipioni,094002,Agnone
+069081,13,San Giovanni Teatino,068028,Pescara
+069082,26,San Martino sulla Marrucina,069022,Chieti
+069083,15,San Salvo,069099,Vasto
+069084,11,Santa Maria Imbaro,069046,Lanciano
+069085,19,Sant'Eusanio del Sangro,069046,Lanciano
+069086,16,San Vito Chietino,069046,Lanciano
+069087,24,Scerni,069005,Atessa
+069088,38,Schiavi di Abruzzo,094002,Agnone
+069089,44,Taranta Peligna,066028,Castel di Sangro
+069090,17,Tollo,069058,Ortona
+069091,27,Torino di Sangro,069046,Lanciano
+069092,12,Tornareccio,069005,Atessa
+069093,42,Torrebruna,069099,Vasto
+069094,14,Torrevecchia Teatina,069022,Chieti
+069095,42,Torricella Peligna,069005,Atessa
+069096,11,Treglio,069046,Lanciano
+069097,36,Tufillo,069099,Vasto
+069098,27,Vacri,069022,Chieti
+069099,0,Vasto,069099,Vasto
+069100,25,Villalfonsina,069099,Vasto
+069101,23,Villamagna,069022,Chieti
+069102,35,Villa Santa Maria,069005,Atessa
+069103,31,Pietraferrazzana,069005,Atessa
+069104,34,Fallo,066028,Castel di Sangro
+100001,51,Cantagallo,100005,Prato
+100002,26,Carmignano,100005,Prato
+100003,20,Montemurlo,047014,Pistoia
+100004,23,Poggio a Caiano,100005,Prato
+100005,0,Prato,100005,Prato
+100006,31,Vaiano,100005,Prato
+100007,41,Vernio,048004,Borgo San Lorenzo

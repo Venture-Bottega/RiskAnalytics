@@ -7,13 +7,13 @@ Civil Protection Priority Score = weighted sum of 5 indicators:
   FLOOD_WEIGHT     * flood_ls_score      (ISPRA hydraulic + landslide)
   WILDFIRE_WEIGHT  * wildfire_score      (EFFIS burned area 2016-2026)
   VULN_WEIGHT      * vulnerability_score (elderly population share)
-  INFRA_WEIGHT     * infra_risk_score    (inverse hospital coverage)
+  INFRA_WEIGHT     * infra_risk_score    (minutes by car to the nearest emergency hospital)
 
 High score = HIGH PRIORITY / HIGH RISK.
-Each component min-max normalised to [0, 100] before combining.
+Each component is on a 0-100 scale before combining.
 """
 
-import os, json, warnings
+import glob, os, json, warnings
 import numpy as np
 import pandas as pd
 import geopandas as gpd
@@ -32,7 +32,9 @@ SEISMIC_CSV   = os.path.join(BASE, "data/raw/sismic_classification_2025/classifi
 ISPRA_CSV     = os.path.join(BASE, "data/raw/ispra_flood_landslide/comuni_pir.csv")
 EFFIS_SHP     = os.path.join(BASE, "data/raw/effis/effis_layer/modis.ba.poly.shp")
 SALUTE_CSV    = os.path.join(BASE, "data/raw/salute/posti_letto_stabilimento_2023.csv")
-HOSPITALS_CSV = os.path.join(OUT_DIR, "hospitals.csv")
+EMERGENCY_XLSX = os.path.join(BASE, "data/raw/salute/Strutture_Emergenza_2025.xlsx")
+DISTANCES_DIR  = os.path.join(BASE, "data/raw/istat_distances")
+HOSPITAL_MINUTES_CSV = os.path.join(OUT_DIR, "hospital_minutes.csv")
 OUT_GEOJSON   = os.path.join(OUT_DIR, "municipalities.geojson")
 OUT_JSON      = os.path.join(OUT_DIR, "lazio_neighborhoods.json")
 OUT_INSIGHTS  = os.path.join(OUT_DIR, "lazio_insights.json")
@@ -178,46 +180,49 @@ else:
 study["wildfire_ha"] = study["id_str"].map(wildfire_lookup).fillna(0)
 print(f"  Comuni with any fire history: {(study['wildfire_ha'] > 0).sum()}")
 
-# ── 5. Emergency Infrastructure (Ministry of Health hospitals) ────────────────
-# One row per hospital site with acute-care beds: public hospitals and accredited
-# private clinics. Sites with only rehabilitation, long-term or psychiatric beds are
-# left out, and two entries at the same address count once.
-print("\nLoading hospitals …")
-if not os.path.exists(HOSPITALS_CSV):
-    beds = pd.read_csv(SALUTE_CSV, sep=";", encoding="cp1252", dtype=str)
-    beds["Subcodice"] = beds["Subcodice"].fillna("").str.strip()
-    beds["acute_beds"] = beds["Totale posti letto"].astype(int)
-    beds = beds[(beds["Tipo di Disciplina"] == "ACUTI") & (beds["acute_beds"] > 0)]
-    beds["general"] = beds["Descrizione disciplina"].str.strip() != "PSICHIATRIA"
-    sites = beds.groupby(["Codice Regione", "Codice struttura", "Subcodice"], as_index=False).agg(
-        id=("Codice Comune", "first"),
-        address=("Indirizzo", "first"),
-        general=("general", "any"),
-        name=("Denominazione Struttura/Stabilimento", "first"),
-        acute_beds=("acute_beds", "sum"),
+# ── 5. Distance from the nearest emergency hospital ──────────────────────────
+# Minutes by car, town hall to town hall, to the nearest comune whose hospital has
+# an emergency room (PS, DEA I or DEA II), in any region. Children's hospitals and
+# children-only emergency rooms do not count.
+MINUTES_FOR_100 = 60
+print("\nLoading distances from emergency hospitals …")
+if not os.path.exists(HOSPITAL_MINUTES_CSV):
+    # The emergency list has no comune code: take it from the hospital beds list.
+    # keep_default_na=False: "NA" is the province of Napoli, not a missing value.
+    beds = pd.read_csv(SALUTE_CSV, sep=";", encoding="cp1252", dtype=str, keep_default_na=False)
+    comune_codes = {
+        (c.strip(), p.strip()): i.strip()
+        for c, p, i in zip(beds["Comune"], beds["Sigla Provincia"], beds["Codice Comune"])
+    }
+    er = pd.read_excel(EMERGENCY_XLSX, sheet_name=0, dtype=str, keep_default_na=False)
+    er["id"] = [comune_codes.get((c.strip(), p.strip())) for c, p in zip(er["Comune"], er["Sigla provincia"])]
+    # Listed in Carrara, but the emergency room is at Ospedale delle Apuane, via Mattei 21, Massa.
+    er.loc[er["Codice struttura"].str.strip() == "090602", "id"] = "045010"
+    print(f"  Hospitals without a comune code: {er.loc[er['id'].isna(), 'Comune'].str.strip().tolist()}")
+    children = er["Denominazione struttura"].str.contains("PEDIATRIC|MEYER|GASLINI|SANTOBONO|SALESI")
+    er_ids = set(er.loc[(er["Livello Emergenza"].str.strip() != "") & ~children, "id"].dropna())
+
+    trips = pd.concat(
+        pd.read_csv(f, sep=";", decimal=",", usecols=["OR_PROCOM", "DEST_PROCOM", "TEP_TOT"])
+          .query("DEST_PROCOM in @dest", local_dict={"dest": {int(i) for i in er_ids}})
+        for f in sorted(glob.glob(os.path.join(DISTANCES_DIR, "*.csv")))
     )
-    sites["id"] = sites["id"].str.strip()
-    sites["name"] = sites["name"].str.split().str.join(" ")
-    sites["address"] = sites["address"].str.upper().str.replace(r"[^A-Z0-9]", "", regex=True)
-    sites = sites[sites["general"] & sites["id"].isin(study["id_str"])]
-    sites = sites.sort_values("acute_beds", ascending=False).drop_duplicates(["id", "address"])
-    sites = sites.sort_values(["id", "name"])
-    sites[["id", "name", "acute_beds"]].to_csv(HOSPITALS_CSV, index=False, lineterminator="\n")
-hospital_counts = pd.read_csv(HOSPITALS_CSV, dtype={"id": str}).groupby("id").size()
+    trips["id"] = trips["OR_PROCOM"].astype(str).str.zfill(6)
+    trips["hospital_id"] = trips["DEST_PROCOM"].astype(str).str.zfill(6)
+    nearest = trips.sort_values(["id", "TEP_TOT", "hospital_id"]).drop_duplicates("id")
+    names = dict(zip(comuni[id_col].astype(str).str.zfill(6), comuni[name_col]))
+    nearest = study[["id_str", name_col]].merge(nearest, left_on="id_str", right_on="id").sort_values("id")
+    pd.DataFrame({
+        "id": nearest["id"], "minutes": nearest["TEP_TOT"].astype(int), "name": nearest[name_col],
+        "hospital_id": nearest["hospital_id"], "hospital_comune": nearest["hospital_id"].map(names),
+    }).to_csv(HOSPITAL_MINUTES_CSV, index=False, lineterminator="\n")
 
-study["hospitals"] = study["id_str"].map(hospital_counts).fillna(0).astype(int)
-
-# Hospital coverage: hospitals per 10,000 residents (low coverage = high risk)
-pop_ref = study["pop_res"].fillna(study["pop_res"].median())
-study["hospitals_per_10k"] = np.where(
-    pop_ref > 0,
-    study["hospitals"] / (pop_ref / 10000.0),
-    0.0
-)
-# Infra risk = INVERSE of coverage (low coverage → high risk)
-study["infra_risk_raw"] = study["hospitals_per_10k"]  # will be inverted during normalisation
-
-print(f"  Hospitals joined. Total: {study['hospitals'].sum():.0f}")
+hospital = pd.read_csv(HOSPITAL_MINUTES_CSV, dtype={"id": str, "hospital_id": str}).set_index("id")
+study["hospital_minutes"] = study["id_str"].map(hospital["minutes"])
+study["hospital_comune"]  = study["id_str"].map(hospital["hospital_comune"])
+missing = study.loc[study["hospital_minutes"].isna(), "id_str"].tolist()
+assert not missing, f"No travel time for: {missing}"
+print(f"  Median: {study['hospital_minutes'].median():.0f} min, max: {study['hospital_minutes'].max():.0f} min")
 
 # ── 6. Compute Civil Protection Priority Score ────────────────────────────────
 print("\nComputing Civil Protection Priority Score …")
@@ -226,7 +231,7 @@ seismic_norm  = study["seismic_score_raw"].values.astype(float)           # alre
 flood_norm    = minmax_norm(study["flood_ls_raw"].values.astype(float))
 wildfire_norm = minmax_norm(study["wildfire_ha"].values.astype(float))
 vuln_norm     = minmax_norm(study["vulnerability_raw"].values.astype(float))
-infra_norm    = minmax_norm(study["infra_risk_raw"].values.astype(float), invert=True)  # invert: low coverage=high risk
+infra_norm    = np.minimum(study["hospital_minutes"].values / MINUTES_FOR_100, 1) * 100  # an hour or more = 100
 
 study["seismic_score"]  = np.round(seismic_norm,  1)
 study["flood_score"]    = np.round(flood_norm,    1)
@@ -306,7 +311,8 @@ for _, row in out_gdf.iterrows():
     vuln    = float(row.get("vuln_score", 0))
     infra   = float(row.get("infra_score", 0))
     zone    = str(study.loc[study["id_str"] == iid, "seismic_zone"].values[0] if iid in study["id_str"].values else "3")
-    hosp    = int(study.loc[study["id_str"] == iid, "hospitals"].values[0] if iid in study["id_str"].values else 0)
+    hosp_min  = int(study.loc[study["id_str"] == iid, "hospital_minutes"].values[0])
+    hosp_town = str(study.loc[study["id_str"] == iid, "hospital_comune"].values[0])
     wf_ha   = float(study.loc[study["id_str"] == iid, "wildfire_ha"].values[0] if iid in study["id_str"].values else 0)
     fl_raw  = float(study.loc[study["id_str"] == iid, "flood_ls_raw"].values[0] if iid in study["id_str"].values else 0)
     anz_p   = float(study.loc[study["id_str"] == iid, "pop_anz_p"].values[0] if iid in study["id_str"].values else 0)
@@ -318,7 +324,7 @@ for _, row in out_gdf.iterrows():
     if flood >= 60: signals.append("significant flood/landslide exposure")
     if wf >= 50: signals.append(f"wildfire history ({wf_ha:.0f} ha burned since 2016)")
     if vuln >= 60: signals.append(f"high elderly population ({anz_p:.1f}% over 64)")
-    if infra >= 60: signals.append("limited hospital coverage")
+    if infra >= 60: signals.append("a long drive to the nearest emergency hospital")
     drivers = ", ".join(signals) if signals else "moderate multi-hazard risk profile"
 
     explanation = (
@@ -327,7 +333,7 @@ for _, row in out_gdf.iterrows():
         f"Flood/landslide composite index: {fl_raw:.1f}. "
         f"Wildfire area recorded since 2016: {wf_ha:.0f} ha. "
         f"Elderly residents (>64): {anz_p:.1f}%. "
-        f"Hospitals in commune: {hosp}."
+        f"Nearest emergency hospital: {hosp_town}, {hosp_min} min by car."
     ).strip()
 
     neighborhoods.append({
@@ -365,13 +371,14 @@ for _, row in out_gdf.iterrows():
             },
             {
                 "key": "emergencyCoverage", "label": "Emergency Coverage",
-                "value": hosp, "score": round(infra, 1),
-                "unit": " hosp.", "weight": INFRA_WEIGHT,
-                "note": "Ministero della Salute 2023 — inverted",
+                "value": hosp_min, "score": round(infra, 1),
+                "unit": " min", "weight": INFRA_WEIGHT,
+                "note": hosp_town,
             },
         ],
         "infrastructure": {
-            "hospitals":    hosp,
+            "hospital_minutes": hosp_min,
+            "hospital_comune":  hosp_town,
             "wildfire_ha":  round(wf_ha, 0),
             "seismic_zone": zone,
         },
