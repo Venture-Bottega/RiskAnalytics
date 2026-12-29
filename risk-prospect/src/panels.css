@@ -1,0 +1,68 @@
+/* Panels shared by Urban and Risk: keep the two copies identical. */
+.shell .app { flex: 1; min-height: 0; height: auto; }
+.rank-list__header { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; }
+.rank-list__title { font-size: 15px; font-weight: 700; }
+.rank-list__hide, .link { background: none; border: 0; padding: 4px 0; font: inherit; font-size: 13px; color: var(--color-accent); text-decoration: underline; cursor: pointer; }
+
+.map-tools { position: absolute; top: 12px; left: 56px; right: 12px; z-index: 750; display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; pointer-events: none; }
+.map-tools > * { pointer-events: auto; }
+.map-tools__list, .weights__toggle {
+  height: 38px; padding: 0 14px; border: 1px solid var(--color-border); border-radius: 8px;
+  background: var(--color-surface); color: var(--color-text-primary);
+  font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; box-shadow: var(--shadow-sm);
+}
+.map-tools .map-mode-toggle { position: static; transform: none; height: 38px; border-radius: 8px; box-shadow: var(--shadow-sm); }
+.map-tools .map-mode-toggle__btn { border-radius: 6px; font-size: 13px; letter-spacing: 0; text-transform: none; padding: 0 12px; }
+
+.weights { position: relative; }
+.weights__toggle[aria-expanded="true"] { border-color: var(--color-accent); color: var(--color-accent); }
+.weights__card {
+  position: absolute; top: 44px; left: 0; width: 290px; padding: 16px;
+  max-height: calc(100dvh - 130px); overflow-y: auto;
+  background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 8px; box-shadow: var(--shadow-md);
+}
+.weights__card p { font-size: 13px; line-height: 1.5; margin-bottom: 14px; color: var(--color-text-secondary); }
+.weights__card label { display: block; margin-bottom: 14px; font-size: 13px; }
+.weights__card label span { display: flex; justify-content: space-between; }
+.weights__card input { width: 100%; margin: 6px 0 2px; }
+.weights__card small { font-size: 12px; color: var(--color-text-secondary); }
+
+.btn, .weights__reset {
+  width: 100%; padding: 11px; border-radius: 6px; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600;
+  background: none; border: 1px solid var(--color-accent); color: var(--color-accent);
+}
+.btn--primary { background: var(--color-accent); color: #fff; margin-top: 10px; }
+.btn:focus-visible, .weights__toggle:focus-visible, .map-tools__list:focus-visible, .link:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+.detail-panel__price { font-size: 22px; font-weight: 700; }
+.detail-panel__small { font-size: 12px; line-height: 1.5; color: var(--color-text-secondary); margin-top: 4px; }
+.detail-panel__signal { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 4px; padding: 2px 8px; margin-top: 6px; }
+
+.compare {
+  position: absolute; bottom: 28px; right: 28px; z-index: 900; width: min(420px, calc(100% - 24px));
+  max-height: calc(100% - 80px); overflow-y: auto;
+  background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 8px; box-shadow: var(--shadow-md);
+}
+.compare__row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.compare__head { padding: 14px 40px 14px 16px; background: var(--color-surface-muted); }
+.compare__head strong { display: block; font-size: 15px; }
+.compare__head b { font-size: 22px; }
+.compare__body { padding: 12px 16px; }
+.compare h4 { font-size: 12px; margin-bottom: 4px; }
+.compare span { font-size: 13px; }
+.compare small { font-size: 12px; color: var(--color-text-secondary); }
+.compare__track { height: 4px; margin: 4px 0 12px; background: var(--color-border); border-radius: 2px; overflow: hidden; }
+.compare__track div { height: 100%; }
+.compare__close { position: absolute; top: 8px; right: 8px; width: 32px; height: 32px; border: 0; background: none; font-size: 20px; cursor: pointer; }
+
+@media (max-width: 767px) {
+  .rank-list { position: absolute; inset: 0; width: 100%; }
+  .map-tools { gap: 6px; }
+  .map-tools .map-mode-toggle__btn { padding: 0 8px; font-size: 12px; }
+  .map-hint { display: none; }
+  .weights { position: static; }
+  .weights__card { top: calc(100% + 6px); width: min(290px, 100%); max-height: calc(100dvh - 240px); }
+  .map-legend { bottom: 76px; }
+  .detail-panel, .chat-panel { width: 100%; max-width: 100vw; }
+  .compare { right: 12px; bottom: 12px; }
+}
