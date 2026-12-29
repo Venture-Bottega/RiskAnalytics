@@ -3,5 +3,5 @@
   { "weight": "flood", "key": "floodLandslide", "label": "Alluvioni e frane", "color": "#2980b9", "note": "Più persone e territorio esposti = più punti", "source": "ISPRA 2020 e 2024" },
   { "weight": "wildfire", "key": "wildfireExposure", "label": "Incendi", "color": "#c96a12", "note": "Più ettari bruciati dal 2016 = più punti", "source": "EFFIS 2016–2026" },
   { "weight": "vuln", "key": "populationVulnerability", "label": "Popolazione fragile", "color": "#8e44ad", "note": "Più anziani e, in misura minore, più bambini e ragazzi = più punti", "source": "ISTAT 2021" },
-  { "weight": "infra", "key": "emergencyCoverage", "label": "Ospedali", "color": "#1e8449", "note": "Meno ospedali per abitante = più punti", "source": "Ministero della Salute 2023" }
+  { "weight": "infra", "key": "emergencyCoverage", "label": "Pronto soccorso più vicino", "color": "#1e8449", "note": "Più minuti in auto = più punti, da un’ora in su il massimo", "source": "Ministero della Salute 2025, tempi ISTAT 2021" }
 ]

@@ -15,6 +15,7 @@ export function showValue(ind) {
         case 'floodLandslide': return `indice ${num(v)}`
         case 'wildfireExposure': return v > 0 ? `${num(v, 0)} ettari` : 'nessuno dal 2016'
         case 'populationVulnerability': return `${num(v)}% oltre i 64 anni`
+        case 'emergencyCoverage': return v > 0 ? `${v} ${v === 1 ? 'minuto' : 'minuti'}, ${ind.note}` : 'nel comune'
         default: return num(v)
     }
 }

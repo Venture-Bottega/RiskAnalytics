@@ -19,8 +19,9 @@ export default function Method() {
             <h3>Da tenere presente</h3>
             <ul>
                 <li>È un indice per orientarsi, non una classificazione ufficiale di rischio.</li>
-                <li>Le voci si confrontano tra i comuni di queste quattro regioni, non con il resto d’Italia.</li>
-                <li>Gli ospedali sono quelli con letti per malati acuti nell’elenco 2023 del Ministero della Salute (IODL 2.0), pubblici e privati accreditati, escluse le sedi solo psichiatriche. Contano solo quelli dentro il comune, non quelli vicini: per questo pesano poco.</li>
+                <li>Alluvioni, incendi e popolazione fragile si confrontano tra i comuni di queste quattro regioni, non con il resto d’Italia.</li>
+                <li>I minuti per il pronto soccorso vanno da municipio a municipio, in auto, in un giorno feriale alle 8:30. Contano anche gli ospedali di altre regioni; quelli pediatrici no.</li>
+                <li>Nei comuni molto estesi il tempo vero cambia da zona a zona, e per le isole non comprende l’attesa del traghetto.</li>
             </ul>
             <p className="method__src">Confini: ISTAT 2025.</p>
         </>
