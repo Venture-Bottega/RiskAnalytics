@@ -26,7 +26,7 @@ It combines open government and satellite datasets into a single, interpretable 
 | **Flood & Landslide Risk** | ISPRA PIR 2020/2024 | Italy-wide | 30% | % population + area exposed (P3/P4) |
 | **Wildfire Exposure** | EFFIS / Copernicus 2016–2026 | EU | 15% | Cumulative burned area (ha) |
 | **Population Vulnerability** | ISPRA PIR (ISTAT 2021 base) | Italy-wide | 20% | Elderly share (>64 yrs) |
-| **Emergency Coverage** | OpenStreetMap via Overpass API | Italy-wide | 10% | Hospitals per capita — inverted |
+| **Emergency Coverage** | Ministero della Salute, posti letto 2023 | Italy-wide | 10% | Hospital sites with acute-care beds per capita — inverted |
 
 All indicators are independently **min-max normalised to [0–100]** before combining. High score = high priority.
 
@@ -105,7 +105,7 @@ Weights are user-adjustable in the interface — sliders recalculate scores in r
 | Flood / Landslide | ISPRA PIR 2020/2024 (CSV) |
 | Wildfire | EFFIS MODIS burned-area polygons (Shapefile) |
 | Boundaries | ISTAT Comuni 2025 shapefile |
-| OSM Infrastructure | Overpass API — bulk spatial join (cached) |
+| Hospitals | Ministero della Salute, [posti letto per stabilimento 2023](https://www.dati.salute.gov.it/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-2023/) (CSV, IODL 2.0) |
 | Deployment | GitHub Pages via GitHub Actions (auto-deploy on `main` push) |
 
 ---
@@ -129,10 +129,10 @@ python scripts/process_data.py
 Required Python packages:
 
 ```bash
-pip install geopandas scipy requests pandas numpy shapely
+pip install geopandas scipy pandas numpy shapely
 ```
 
-**Caches** — wildfire scores (`wildfire_scores.csv`) and OSM hospital data (`osm_infrastructure.csv`) are saved to `data/processed/` after first run. Delete them to force a full refresh from source.
+**Caches** — wildfire scores (`wildfire_scores.csv`) and the hospital list (`hospitals.csv`) are saved to `data/processed/` after first run. Delete them to force a full refresh from source.
 
 ---
 
@@ -147,6 +147,7 @@ RiskAnalytics/
 │   │   ├── istat_admin_boundaries_2025/   # ISTAT comuni shapefile
 │   │   ├── sismic_classification_2025/    # DPC seismic zone CSV
 │   │   ├── ispra_flood_landslide/         # ISPRA PIR CSV
+│   │   ├── salute/                        # Ministero della Salute hospital beds CSV
 │   │   ├── effis/                         # EFFIS burned-area shapefile
 │   │   ├── pop_2024/                      # ISTAT population CSVs
 │   │   └── pop_2025/
@@ -154,7 +155,7 @@ RiskAnalytics/
 │       ├── lazio_neighborhoods.json # Full municipality data (all indicators)
 │       ├── municipalities.geojson   # Simplified boundaries + scores
 │       ├── wildfire_scores.csv      # EFFIS spatial join cache
-│       └── osm_infrastructure.csv   # Overpass hospital join cache
+│       └── hospitals.csv            # Hospital sites with acute-care beds
 └── risk-prospect/                   # React application
     ├── .github/workflows/
     │   └── deploy.yml               # GitHub Actions — auto-deploy to Pages
@@ -184,7 +185,7 @@ RiskAnalytics/
 3. **Flood & landslide** — ISPRA PIR CSV → % population and area exposed at P3/P4 → composite index
 4. **Vulnerability** — ISPRA PIR (ISTAT 2021 base) → elderly share (>64) and youth share → weighted index
 5. **Wildfire exposure** — EFFIS MODIS shapefile → spatial join to comuni → cumulative burned ha 2016–2026 (cached)
-6. **Emergency coverage** — OpenStreetMap Overpass API → hospital count per comune → per-capita, inverted (cached)
+6. **Emergency coverage** — Ministero della Salute beds per site (1 January 2023) → sites with acute-care beds per comune (psychiatric-only sites left out, same address counted once) → per-capita, inverted. Only hospitals inside the comune count, not those nearby; non-accredited private clinics and military hospitals are not in the source
 7. **Score computation** — min-max normalise each indicator → weighted composite Priority Score
 8. **Export** — `municipalities.geojson` + `lazio_neighborhoods.json` → auto-synced to React app
 
@@ -208,7 +209,7 @@ This means the processed data files in `data/processed/` must be committed after
 ## Data & Security
 
 - No personal data collected · no user accounts · no API keys in client code
-- All source data is open and public: DPC, ISPRA, EFFIS/Copernicus, ISTAT, OpenStreetMap
+- All source data is open and public: DPC, ISPRA, EFFIS/Copernicus, ISTAT, Ministero della Salute (IODL 2.0)
 - Raw datasets (several GB total) are excluded from the repository
 - No contact form: only an email link
 
