@@ -126,7 +126,8 @@ export default function MapView({ neighborhoods: data, selectedId, compareIds = 
         if (target && lastFlown.current !== selectedId) {
             mapInstanceRef.current.flyToBounds(target.getBounds(), { maxZoom: 10, padding: [40, 40], duration: 1 })
         }
-        lastFlown.current = selectedId
+        // Before the map has loaded there is no target yet: keep the flight pending.
+        if (target || !selectedId) lastFlown.current = selectedId
         Object.entries(layersRef.current).forEach(([id, layer]) => {
             if (id === selectedId) {
                 layer.setStyle({ fillOpacity: 0.97, weight: 2.5, color: '#1e2a4a' })
