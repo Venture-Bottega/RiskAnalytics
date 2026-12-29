@@ -7138,12 +7138,12 @@
   },
   {
     "id": "051010",
-    "name": "Castel San NiccolÃ²",
+    "name": "Castel San Niccolò",
     "region": "Toscana",
     "prospectScore": 46.4,
     "scoreMin": 14.5,
     "scoreMax": 69.5,
-    "explanation": "Castel San NiccolÃ² (Toscana) shows seismic zone 2 (high hazard), limited hospital coverage. Seismic classification: Zone 2 – High. Flood/landslide composite index: 18.9. Wildfire area recorded since 2016: 0 ha. Elderly residents (>64): 30.4%. Hospitals in commune: 0.",
+    "explanation": "Castel San Niccolò (Toscana) shows seismic zone 2 (high hazard), limited hospital coverage. Seismic classification: Zone 2 – High. Flood/landslide composite index: 18.9. Wildfire area recorded since 2016: 0 ha. Elderly residents (>64): 30.4%. Hospitals in commune: 0.",
     "indicators": [
       {
         "key": "seismicHazard",
@@ -37272,12 +37272,12 @@
   },
   {
     "id": "054013",
-    "name": "CittÃ  di Castello",
+    "name": "Città di Castello",
     "region": "Umbria",
     "prospectScore": 33.1,
     "scoreMin": 14.5,
     "scoreMax": 69.5,
-    "explanation": "CittÃ  di Castello (Umbria) shows seismic zone 2 (high hazard), limited hospital coverage. Seismic classification: Zone 2 – High. Flood/landslide composite index: 2.9. Wildfire area recorded since 2016: 8 ha. Elderly residents (>64): 26.1%. Hospitals in commune: 1.",
+    "explanation": "Città di Castello (Umbria) shows seismic zone 2 (high hazard), limited hospital coverage. Seismic classification: Zone 2 – High. Flood/landslide composite index: 2.9. Wildfire area recorded since 2016: 8 ha. Elderly residents (>64): 26.1%. Hospitals in commune: 1.",
     "indicators": [
       {
         "key": "seismicHazard",
@@ -39102,12 +39102,12 @@
   },
   {
     "id": "068012",
-    "name": "CittÃ  Sant'Angelo",
+    "name": "Città Sant'Angelo",
     "region": "Abruzzo",
     "prospectScore": 32.7,
     "scoreMin": 14.5,
     "scoreMax": 69.5,
-    "explanation": "CittÃ  Sant'Angelo (Abruzzo) shows seismic zone 2 (high hazard), limited hospital coverage. Seismic classification: Zone 2 – High. Flood/landslide composite index: 5.7. Wildfire area recorded since 2016: 28 ha. Elderly residents (>64): 20.4%. Hospitals in commune: 0.",
+    "explanation": "Città Sant'Angelo (Abruzzo) shows seismic zone 2 (high hazard), limited hospital coverage. Seismic classification: Zone 2 – High. Flood/landslide composite index: 5.7. Wildfire area recorded since 2016: 28 ha. Elderly residents (>64): 20.4%. Hospitals in commune: 0.",
     "indicators": [
       {
         "key": "seismicHazard",
@@ -52644,12 +52644,12 @@
   },
   {
     "id": "054012",
-    "name": "CittÃ  della Pieve",
+    "name": "Città della Pieve",
     "region": "Umbria",
     "prospectScore": 27.9,
     "scoreMin": 14.5,
     "scoreMax": 69.5,
-    "explanation": "CittÃ  della Pieve (Umbria) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 6.0. Wildfire area recorded since 2016: 49 ha. Elderly residents (>64): 28.4%. Hospitals in commune: 1.",
+    "explanation": "Città della Pieve (Umbria) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 6.0. Wildfire area recorded since 2016: 49 ha. Elderly residents (>64): 28.4%. Hospitals in commune: 1.",
     "indicators": [
       {
         "key": "seismicHazard",
@@ -53681,12 +53681,12 @@
   },
   {
     "id": "051040",
-    "name": "Castelfranco PiandiscÃ²",
+    "name": "Castelfranco Piandiscò",
     "region": "Toscana",
     "prospectScore": 27.6,
     "scoreMin": 14.5,
     "scoreMax": 69.5,
-    "explanation": "Castelfranco PiandiscÃ² (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 9.4. Wildfire area recorded since 2016: 4 ha. Elderly residents (>64): 22.9%. Hospitals in commune: 1.",
+    "explanation": "Castelfranco Piandiscò (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 9.4. Wildfire area recorded since 2016: 4 ha. Elderly residents (>64): 22.9%. Hospitals in commune: 1.",
     "indicators": [
       {
         "key": "seismicHazard",

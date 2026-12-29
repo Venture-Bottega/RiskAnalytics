@@ -63,7 +63,7 @@ def pct_rank(arr):
 
 # ── 1. Load comuni ─────────────────────────────────────────────────────────────
 print("Loading ISTAT comuni shapefile …")
-comuni = gpd.read_file(COMUNI_SHP)
+comuni = gpd.read_file(COMUNI_SHP, encoding="utf-8")
 name_col = next(c for c in ["COMUNE", "DEN_COM"] if c in comuni.columns)
 id_col   = next(c for c in ["PRO_COM_T", "PRO_COM"] if c in comuni.columns)
 reg_col  = next(c for c in ["COD_REG", "REGIONE"] if c in comuni.columns)
