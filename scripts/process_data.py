@@ -13,11 +13,10 @@ High score = HIGH PRIORITY / HIGH RISK.
 Each component min-max normalised to [0, 100] before combining.
 """
 
-import os, json, time, warnings
+import os, json, warnings
 import numpy as np
 import pandas as pd
 import geopandas as gpd
-import requests
 from shapely.geometry import box
 from scipy.stats import percentileofscore
 
@@ -32,7 +31,8 @@ COMUNI_SHP    = os.path.join(BASE, "data/raw/istat_admin_boundaries_2025/Com0101
 SEISMIC_CSV   = os.path.join(BASE, "data/raw/sismic_classification_2025/classificazione-sismica-aggiornata-maggio-2025.csv")
 ISPRA_CSV     = os.path.join(BASE, "data/raw/ispra_flood_landslide/comuni_pir.csv")
 EFFIS_SHP     = os.path.join(BASE, "data/raw/effis/effis_layer/modis.ba.poly.shp")
-OSM_CACHE_CSV = os.path.join(OUT_DIR, "osm_infrastructure.csv")
+SALUTE_CSV    = os.path.join(BASE, "data/raw/salute/posti_letto_stabilimento_2023.csv")
+HOSPITALS_CSV = os.path.join(OUT_DIR, "hospitals.csv")
 OUT_GEOJSON   = os.path.join(OUT_DIR, "municipalities.geojson")
 OUT_JSON      = os.path.join(OUT_DIR, "lazio_neighborhoods.json")
 OUT_INSIGHTS  = os.path.join(OUT_DIR, "lazio_insights.json")
@@ -47,8 +47,6 @@ WILDFIRE_WEIGHT = 0.15
 VULN_WEIGHT     = 0.20
 INFRA_WEIGHT    = 0.10
 assert round(SEISMIC_WEIGHT + FLOOD_WEIGHT + WILDFIRE_WEIGHT + VULN_WEIGHT + INFRA_WEIGHT, 10) == 1.0
-
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
 
 # ── helpers ───────────────────────────────────────────────────────────────────
 def minmax_norm(arr, invert=False):
@@ -180,63 +178,39 @@ else:
 study["wildfire_ha"] = study["id_str"].map(wildfire_lookup).fillna(0)
 print(f"  Comuni with any fire history: {(study['wildfire_ha'] > 0).sum()}")
 
-# ── 5. Emergency Infrastructure (OSM hospitals) ───────────────────────────────
-print("\nFetching hospital infrastructure from OpenStreetMap …")
+# ── 5. Emergency Infrastructure (Ministry of Health hospitals) ────────────────
+# One row per hospital site with acute-care beds: public hospitals and accredited
+# private clinics. Sites with only rehabilitation or long-term beds are left out.
+print("\nLoading hospitals …")
+if not os.path.exists(HOSPITALS_CSV):
+    beds = pd.read_csv(SALUTE_CSV, sep=";", encoding="cp1252", dtype=str)
+    beds["Subcodice"] = beds["Subcodice"].fillna("").str.strip()
+    beds["acute_beds"] = beds["Totale posti letto"].astype(int)
+    beds = beds[(beds["Tipo di Disciplina"] == "ACUTI") & (beds["acute_beds"] > 0)]
+    sites = beds.groupby(["Codice Regione", "Codice struttura", "Subcodice"], as_index=False).agg(
+        id=("Codice Comune", "first"),
+        name=("Denominazione Struttura/Stabilimento", "first"),
+        acute_beds=("acute_beds", "sum"),
+    )
+    sites["id"] = sites["id"].str.strip()
+    sites["name"] = sites["name"].str.split().str.join(" ")
+    sites = sites[sites["id"].isin(study["id_str"])].sort_values(["id", "name"])
+    sites[["id", "name", "acute_beds"]].to_csv(HOSPITALS_CSV, index=False, lineterminator="\n")
+hospital_counts = pd.read_csv(HOSPITALS_CSV, dtype={"id": str}).groupby("id").size()
 
-if os.path.exists(OSM_CACHE_CSV):
-    print(f"  Loading from cache: {OSM_CACHE_CSV}")
-    osm_df = pd.read_csv(OSM_CACHE_CSV, dtype={"id": str})
-    osm_lookup = osm_df.set_index("id").to_dict(orient="index")
-else:
-    from shapely.geometry import Point
-    b = bbox_wgs84
-    bbox_str = f"{b[1]:.3f},{b[0]:.3f},{b[3]:.3f},{b[2]:.3f}"
-    tags = 'node["amenity"="hospital"]'
-    query = f'[out:json][timeout:120];({tags}({bbox_str}););out;'
-    osm_rows = []
-    try:
-        r = requests.get(OVERPASS_URL, params={"data": query}, timeout=150)
-        r.raise_for_status()
-        elements = r.json().get("elements", [])
-        print(f"  Hospitals found: {len(elements)}")
-        for el in elements:
-            if el.get("lat") and el.get("lon"):
-                osm_rows.append({"lat": el["lat"], "lon": el["lon"]})
-        time.sleep(2)
-    except Exception as e:
-        print(f"  WARNING: OSM query failed ({e})")
-
-    if osm_rows:
-        osm_gdf = gpd.GeoDataFrame(
-            osm_rows,
-            geometry=[Point(r["lon"], r["lat"]) for r in osm_rows],
-            crs=4326
-        )
-        joined_osm = gpd.sjoin(osm_gdf, study_wgs[["id_str", "geometry"]], how="left", predicate="within")
-        counts = joined_osm.groupby("id_str").size().reset_index(name="hospitals")
-        osm_df = study[["id_str"]].rename(columns={"id_str": "id"}).merge(
-            counts.rename(columns={"id_str": "id"}), on="id", how="left"
-        ).fillna(0).astype({"hospitals": int})
-    else:
-        osm_df = study[["id_str"]].rename(columns={"id_str": "id"}).copy()
-        osm_df["hospitals"] = 0
-
-    osm_df.to_csv(OSM_CACHE_CSV, index=False)
-    osm_lookup = osm_df.set_index("id").to_dict(orient="index")
-
-study["osm_hospitals"] = study["id_str"].map(lambda x: osm_lookup.get(x, {}).get("hospitals", 0))
+study["hospitals"] = study["id_str"].map(hospital_counts).fillna(0).astype(int)
 
 # Hospital coverage: hospitals per 10,000 residents (low coverage = high risk)
 pop_ref = study["pop_res"].fillna(study["pop_res"].median())
 study["hospitals_per_10k"] = np.where(
     pop_ref > 0,
-    study["osm_hospitals"] / (pop_ref / 10000.0),
+    study["hospitals"] / (pop_ref / 10000.0),
     0.0
 )
 # Infra risk = INVERSE of coverage (low coverage → high risk)
 study["infra_risk_raw"] = study["hospitals_per_10k"]  # will be inverted during normalisation
 
-print(f"  Hospitals joined. Total: {study['osm_hospitals'].sum():.0f}")
+print(f"  Hospitals joined. Total: {study['hospitals'].sum():.0f}")
 
 # ── 6. Compute Civil Protection Priority Score ────────────────────────────────
 print("\nComputing Civil Protection Priority Score …")
@@ -325,7 +299,7 @@ for _, row in out_gdf.iterrows():
     vuln    = float(row.get("vuln_score", 0))
     infra   = float(row.get("infra_score", 0))
     zone    = str(study.loc[study["id_str"] == iid, "seismic_zone"].values[0] if iid in study["id_str"].values else "3")
-    hosp    = int(study.loc[study["id_str"] == iid, "osm_hospitals"].values[0] if iid in study["id_str"].values else 0)
+    hosp    = int(study.loc[study["id_str"] == iid, "hospitals"].values[0] if iid in study["id_str"].values else 0)
     wf_ha   = float(study.loc[study["id_str"] == iid, "wildfire_ha"].values[0] if iid in study["id_str"].values else 0)
     fl_raw  = float(study.loc[study["id_str"] == iid, "flood_ls_raw"].values[0] if iid in study["id_str"].values else 0)
     anz_p   = float(study.loc[study["id_str"] == iid, "pop_anz_p"].values[0] if iid in study["id_str"].values else 0)
@@ -386,7 +360,7 @@ for _, row in out_gdf.iterrows():
                 "key": "emergencyCoverage", "label": "Emergency Coverage",
                 "value": hosp, "score": round(infra, 1),
                 "unit": " hosp.", "weight": INFRA_WEIGHT,
-                "note": "Hospitals (OSM) — inverted",
+                "note": "Ministero della Salute 2023 — inverted",
             },
         ],
         "infrastructure": {
