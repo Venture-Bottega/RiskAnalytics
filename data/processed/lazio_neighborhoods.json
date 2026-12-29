@@ -26535,6 +26535,67 @@
     }
   },
   {
+    "id": "046017",
+    "name": "Lucca",
+    "region": "Toscana",
+    "prospectScore": 36.5,
+    "scoreMin": 14.5,
+    "scoreMax": 69.5,
+    "explanation": "Lucca (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 14.0. Wildfire area recorded since 2016: 1526 ha. Elderly residents (>64): 25.8%. Hospitals in commune: 3.",
+    "indicators": [
+      {
+        "key": "seismicHazard",
+        "label": "Seismic Hazard",
+        "value": 33.0,
+        "score": 33.0,
+        "unit": "",
+        "weight": 0.25,
+        "note": "Zone 3"
+      },
+      {
+        "key": "floodLandslide",
+        "label": "Flood / Landslide Risk",
+        "value": 14.0,
+        "score": 33.3,
+        "unit": "",
+        "weight": 0.3,
+        "note": "ISPRA 2020/2024"
+      },
+      {
+        "key": "wildfireExposure",
+        "label": "Wildfire Exposure",
+        "value": 1526.0,
+        "score": 28.2,
+        "unit": " ha",
+        "weight": 0.15,
+        "note": "EFFIS 2016–2026"
+      },
+      {
+        "key": "populationVulnerability",
+        "label": "Population Vulnerability",
+        "value": 25.8,
+        "score": 21.7,
+        "unit": "%",
+        "weight": 0.2,
+        "note": "Elderly share (ISTAT 2021)"
+      },
+      {
+        "key": "emergencyCoverage",
+        "label": "Emergency Coverage",
+        "value": 3,
+        "score": 96.9,
+        "unit": " hosp.",
+        "weight": 0.1,
+        "note": "Ministero della Salute 2023 — inverted"
+      }
+    ],
+    "infrastructure": {
+      "hospitals": 3,
+      "wildfire_ha": 1526.0,
+      "seismic_zone": "3"
+    }
+  },
+  {
     "id": "069079",
     "name": "San Buono",
     "region": "Abruzzo",
@@ -26959,67 +27020,6 @@
       "hospitals": 1,
       "wildfire_ha": 0.0,
       "seismic_zone": "2B"
-    }
-  },
-  {
-    "id": "046017",
-    "name": "Lucca",
-    "region": "Toscana",
-    "prospectScore": 36.4,
-    "scoreMin": 14.5,
-    "scoreMax": 69.5,
-    "explanation": "Lucca (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 14.0. Wildfire area recorded since 2016: 1526 ha. Elderly residents (>64): 25.8%. Hospitals in commune: 4.",
-    "indicators": [
-      {
-        "key": "seismicHazard",
-        "label": "Seismic Hazard",
-        "value": 33.0,
-        "score": 33.0,
-        "unit": "",
-        "weight": 0.25,
-        "note": "Zone 3"
-      },
-      {
-        "key": "floodLandslide",
-        "label": "Flood / Landslide Risk",
-        "value": 14.0,
-        "score": 33.3,
-        "unit": "",
-        "weight": 0.3,
-        "note": "ISPRA 2020/2024"
-      },
-      {
-        "key": "wildfireExposure",
-        "label": "Wildfire Exposure",
-        "value": 1526.0,
-        "score": 28.2,
-        "unit": " ha",
-        "weight": 0.15,
-        "note": "EFFIS 2016–2026"
-      },
-      {
-        "key": "populationVulnerability",
-        "label": "Population Vulnerability",
-        "value": 25.8,
-        "score": 21.7,
-        "unit": "%",
-        "weight": 0.2,
-        "note": "Elderly share (ISTAT 2021)"
-      },
-      {
-        "key": "emergencyCoverage",
-        "label": "Emergency Coverage",
-        "value": 4,
-        "score": 95.9,
-        "unit": " hosp.",
-        "weight": 0.1,
-        "note": "Ministero della Salute 2023 — inverted"
-      }
-    ],
-    "infrastructure": {
-      "hospitals": 4,
-      "wildfire_ha": 1526.0,
-      "seismic_zone": "3"
     }
   },
   {
@@ -28792,6 +28792,67 @@
     }
   },
   {
+    "id": "050026",
+    "name": "Pisa",
+    "region": "Toscana",
+    "prospectScore": 35.6,
+    "scoreMin": 14.5,
+    "scoreMax": 69.5,
+    "explanation": "Pisa (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 19.0. Wildfire area recorded since 2016: 0 ha. Elderly residents (>64): 26.1%. Hospitals in commune: 5.",
+    "indicators": [
+      {
+        "key": "seismicHazard",
+        "label": "Seismic Hazard",
+        "value": 33.0,
+        "score": 33.0,
+        "unit": "",
+        "weight": 0.25,
+        "note": "Zone 3"
+      },
+      {
+        "key": "floodLandslide",
+        "label": "Flood / Landslide Risk",
+        "value": 19.0,
+        "score": 45.1,
+        "unit": "",
+        "weight": 0.3,
+        "note": "ISPRA 2020/2024"
+      },
+      {
+        "key": "wildfireExposure",
+        "label": "Wildfire Exposure",
+        "value": 0.0,
+        "score": 0.0,
+        "unit": " ha",
+        "weight": 0.15,
+        "note": "EFFIS 2016–2026"
+      },
+      {
+        "key": "populationVulnerability",
+        "label": "Population Vulnerability",
+        "value": 26.1,
+        "score": 21.5,
+        "unit": "%",
+        "weight": 0.2,
+        "note": "Elderly share (ISTAT 2021)"
+      },
+      {
+        "key": "emergencyCoverage",
+        "label": "Emergency Coverage",
+        "value": 5,
+        "score": 94.9,
+        "unit": " hosp.",
+        "weight": 0.1,
+        "note": "Ministero della Salute 2023 — inverted"
+      }
+    ],
+    "infrastructure": {
+      "hospitals": 5,
+      "wildfire_ha": 0.0,
+      "seismic_zone": "3"
+    }
+  },
+  {
     "id": "069012",
     "name": "Carunchio",
     "region": "Abruzzo",
@@ -28850,67 +28911,6 @@
       "hospitals": 0,
       "wildfire_ha": 0.0,
       "seismic_zone": "2"
-    }
-  },
-  {
-    "id": "050026",
-    "name": "Pisa",
-    "region": "Toscana",
-    "prospectScore": 35.5,
-    "scoreMin": 14.5,
-    "scoreMax": 69.5,
-    "explanation": "Pisa (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 19.0. Wildfire area recorded since 2016: 0 ha. Elderly residents (>64): 26.1%. Hospitals in commune: 6.",
-    "indicators": [
-      {
-        "key": "seismicHazard",
-        "label": "Seismic Hazard",
-        "value": 33.0,
-        "score": 33.0,
-        "unit": "",
-        "weight": 0.25,
-        "note": "Zone 3"
-      },
-      {
-        "key": "floodLandslide",
-        "label": "Flood / Landslide Risk",
-        "value": 19.0,
-        "score": 45.1,
-        "unit": "",
-        "weight": 0.3,
-        "note": "ISPRA 2020/2024"
-      },
-      {
-        "key": "wildfireExposure",
-        "label": "Wildfire Exposure",
-        "value": 0.0,
-        "score": 0.0,
-        "unit": " ha",
-        "weight": 0.15,
-        "note": "EFFIS 2016–2026"
-      },
-      {
-        "key": "populationVulnerability",
-        "label": "Population Vulnerability",
-        "value": 26.1,
-        "score": 21.5,
-        "unit": "%",
-        "weight": 0.2,
-        "note": "Elderly share (ISTAT 2021)"
-      },
-      {
-        "key": "emergencyCoverage",
-        "label": "Emergency Coverage",
-        "value": 6,
-        "score": 93.9,
-        "unit": " hosp.",
-        "weight": 0.1,
-        "note": "Ministero della Salute 2023 — inverted"
-      }
-    ],
-    "infrastructure": {
-      "hospitals": 6,
-      "wildfire_ha": 0.0,
-      "seismic_zone": "3"
     }
   },
   {
@@ -32452,6 +32452,67 @@
     }
   },
   {
+    "id": "055032",
+    "name": "Terni",
+    "region": "Umbria",
+    "prospectScore": 34.6,
+    "scoreMin": 14.5,
+    "scoreMax": 69.5,
+    "explanation": "Terni (Umbria) shows seismic zone 2 (high hazard), limited hospital coverage. Seismic classification: Zone 2 – High. Flood/landslide composite index: 3.9. Wildfire area recorded since 2016: 61 ha. Elderly residents (>64): 27.6%. Hospitals in commune: 1.",
+    "indicators": [
+      {
+        "key": "seismicHazard",
+        "label": "Seismic Hazard",
+        "value": 66.0,
+        "score": 66.0,
+        "unit": "",
+        "weight": 0.25,
+        "note": "Zone 2"
+      },
+      {
+        "key": "floodLandslide",
+        "label": "Flood / Landslide Risk",
+        "value": 3.9,
+        "score": 9.4,
+        "unit": "",
+        "weight": 0.3,
+        "note": "ISPRA 2020/2024"
+      },
+      {
+        "key": "wildfireExposure",
+        "label": "Wildfire Exposure",
+        "value": 61.0,
+        "score": 1.1,
+        "unit": " ha",
+        "weight": 0.15,
+        "note": "EFFIS 2016–2026"
+      },
+      {
+        "key": "populationVulnerability",
+        "label": "Population Vulnerability",
+        "value": 27.6,
+        "score": 26.1,
+        "unit": "%",
+        "weight": 0.2,
+        "note": "Elderly share (ISTAT 2021)"
+      },
+      {
+        "key": "emergencyCoverage",
+        "label": "Emergency Coverage",
+        "value": 1,
+        "score": 99.1,
+        "unit": " hosp.",
+        "weight": 0.1,
+        "note": "Ministero della Salute 2023 — inverted"
+      }
+    ],
+    "infrastructure": {
+      "hospitals": 1,
+      "wildfire_ha": 61.0,
+      "seismic_zone": "2"
+    }
+  },
+  {
     "id": "048024",
     "name": "Lastra a Signa",
     "region": "Toscana",
@@ -32510,67 +32571,6 @@
       "hospitals": 0,
       "wildfire_ha": 0.0,
       "seismic_zone": "3"
-    }
-  },
-  {
-    "id": "055032",
-    "name": "Terni",
-    "region": "Umbria",
-    "prospectScore": 34.5,
-    "scoreMin": 14.5,
-    "scoreMax": 69.5,
-    "explanation": "Terni (Umbria) shows seismic zone 2 (high hazard), limited hospital coverage. Seismic classification: Zone 2 – High. Flood/landslide composite index: 3.9. Wildfire area recorded since 2016: 61 ha. Elderly residents (>64): 27.6%. Hospitals in commune: 2.",
-    "indicators": [
-      {
-        "key": "seismicHazard",
-        "label": "Seismic Hazard",
-        "value": 66.0,
-        "score": 66.0,
-        "unit": "",
-        "weight": 0.25,
-        "note": "Zone 2"
-      },
-      {
-        "key": "floodLandslide",
-        "label": "Flood / Landslide Risk",
-        "value": 3.9,
-        "score": 9.4,
-        "unit": "",
-        "weight": 0.3,
-        "note": "ISPRA 2020/2024"
-      },
-      {
-        "key": "wildfireExposure",
-        "label": "Wildfire Exposure",
-        "value": 61.0,
-        "score": 1.1,
-        "unit": " ha",
-        "weight": 0.15,
-        "note": "EFFIS 2016–2026"
-      },
-      {
-        "key": "populationVulnerability",
-        "label": "Population Vulnerability",
-        "value": 27.6,
-        "score": 26.1,
-        "unit": "%",
-        "weight": 0.2,
-        "note": "Elderly share (ISTAT 2021)"
-      },
-      {
-        "key": "emergencyCoverage",
-        "label": "Emergency Coverage",
-        "value": 2,
-        "score": 98.3,
-        "unit": " hosp.",
-        "weight": 0.1,
-        "note": "Ministero della Salute 2023 — inverted"
-      }
-    ],
-    "infrastructure": {
-      "hospitals": 2,
-      "wildfire_ha": 61.0,
-      "seismic_zone": "2"
     }
   },
   {
@@ -34532,7 +34532,7 @@
     "prospectScore": 33.9,
     "scoreMin": 14.5,
     "scoreMax": 69.5,
-    "explanation": "Roma (Lazio) shows seismic zone 2A-3A-3B (high hazard), limited hospital coverage. Seismic classification: 2A-3A-3B. Flood/landslide composite index: 2.3. Wildfire area recorded since 2016: 972 ha. Elderly residents (>64): 23.3%. Hospitals in commune: 53.",
+    "explanation": "Roma (Lazio) shows seismic zone 2A-3A-3B (high hazard), limited hospital coverage. Seismic classification: 2A-3A-3B. Flood/landslide composite index: 2.3. Wildfire area recorded since 2016: 972 ha. Elderly residents (>64): 23.3%. Hospitals in commune: 52.",
     "indicators": [
       {
         "key": "seismicHazard",
@@ -34573,15 +34573,15 @@
       {
         "key": "emergencyCoverage",
         "label": "Emergency Coverage",
-        "value": 53,
-        "score": 98.2,
+        "value": 52,
+        "score": 98.3,
         "unit": " hosp.",
         "weight": 0.1,
         "note": "Ministero della Salute 2023 — inverted"
       }
     ],
     "infrastructure": {
-      "hospitals": 53,
+      "hospitals": 52,
       "wildfire_ha": 972.0,
       "seismic_zone": "2A-3A-3B"
     }
@@ -56065,7 +56065,7 @@
     "prospectScore": 26.1,
     "scoreMin": 14.5,
     "scoreMax": 69.5,
-    "explanation": "Firenze (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 4.8. Wildfire area recorded since 2016: 0 ha. Elderly residents (>64): 26.4%. Hospitals in commune: 9.",
+    "explanation": "Firenze (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 4.8. Wildfire area recorded since 2016: 0 ha. Elderly residents (>64): 26.4%. Hospitals in commune: 7.",
     "indicators": [
       {
         "key": "seismicHazard",
@@ -56106,15 +56106,15 @@
       {
         "key": "emergencyCoverage",
         "label": "Emergency Coverage",
-        "value": 9,
-        "score": 97.7,
+        "value": 7,
+        "score": 98.2,
         "unit": " hosp.",
         "weight": 0.1,
         "note": "Ministero della Salute 2023 — inverted"
       }
     ],
     "infrastructure": {
-      "hospitals": 9,
+      "hospitals": 7,
       "wildfire_ha": 0.0,
       "seismic_zone": "3"
     }
@@ -56852,6 +56852,67 @@
     }
   },
   {
+    "id": "052032",
+    "name": "Siena",
+    "region": "Toscana",
+    "prospectScore": 25.6,
+    "scoreMin": 14.5,
+    "scoreMax": 69.5,
+    "explanation": "Siena (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 2.8. Wildfire area recorded since 2016: 0 ha. Elderly residents (>64): 28.1%. Hospitals in commune: 1.",
+    "indicators": [
+      {
+        "key": "seismicHazard",
+        "label": "Seismic Hazard",
+        "value": 33.0,
+        "score": 33.0,
+        "unit": "",
+        "weight": 0.25,
+        "note": "Zone 3"
+      },
+      {
+        "key": "floodLandslide",
+        "label": "Flood / Landslide Risk",
+        "value": 2.8,
+        "score": 6.6,
+        "unit": "",
+        "weight": 0.3,
+        "note": "ISPRA 2020/2024"
+      },
+      {
+        "key": "wildfireExposure",
+        "label": "Wildfire Exposure",
+        "value": 0.0,
+        "score": 0.0,
+        "unit": " ha",
+        "weight": 0.15,
+        "note": "EFFIS 2016–2026"
+      },
+      {
+        "key": "populationVulnerability",
+        "label": "Population Vulnerability",
+        "value": 28.1,
+        "score": 27.6,
+        "unit": "%",
+        "weight": 0.2,
+        "note": "Elderly share (ISTAT 2021)"
+      },
+      {
+        "key": "emergencyCoverage",
+        "label": "Emergency Coverage",
+        "value": 1,
+        "score": 98.3,
+        "unit": " hosp.",
+        "weight": 0.1,
+        "note": "Ministero della Salute 2023 — inverted"
+      }
+    ],
+    "infrastructure": {
+      "hospitals": 1,
+      "wildfire_ha": 0.0,
+      "seismic_zone": "3"
+    }
+  },
+  {
     "id": "053019",
     "name": "Pitigliano",
     "region": "Toscana",
@@ -57396,67 +57457,6 @@
     ],
     "infrastructure": {
       "hospitals": 0,
-      "wildfire_ha": 0.0,
-      "seismic_zone": "3"
-    }
-  },
-  {
-    "id": "052032",
-    "name": "Siena",
-    "region": "Toscana",
-    "prospectScore": 25.4,
-    "scoreMin": 14.5,
-    "scoreMax": 69.5,
-    "explanation": "Siena (Toscana) shows limited hospital coverage. Seismic classification: Zone 3 – Medium. Flood/landslide composite index: 2.8. Wildfire area recorded since 2016: 0 ha. Elderly residents (>64): 28.1%. Hospitals in commune: 2.",
-    "indicators": [
-      {
-        "key": "seismicHazard",
-        "label": "Seismic Hazard",
-        "value": 33.0,
-        "score": 33.0,
-        "unit": "",
-        "weight": 0.25,
-        "note": "Zone 3"
-      },
-      {
-        "key": "floodLandslide",
-        "label": "Flood / Landslide Risk",
-        "value": 2.8,
-        "score": 6.6,
-        "unit": "",
-        "weight": 0.3,
-        "note": "ISPRA 2020/2024"
-      },
-      {
-        "key": "wildfireExposure",
-        "label": "Wildfire Exposure",
-        "value": 0.0,
-        "score": 0.0,
-        "unit": " ha",
-        "weight": 0.15,
-        "note": "EFFIS 2016–2026"
-      },
-      {
-        "key": "populationVulnerability",
-        "label": "Population Vulnerability",
-        "value": 28.1,
-        "score": 27.6,
-        "unit": "%",
-        "weight": 0.2,
-        "note": "Elderly share (ISTAT 2021)"
-      },
-      {
-        "key": "emergencyCoverage",
-        "label": "Emergency Coverage",
-        "value": 2,
-        "score": 96.6,
-        "unit": " hosp.",
-        "weight": 0.1,
-        "note": "Ministero della Salute 2023 — inverted"
-      }
-    ],
-    "infrastructure": {
-      "hospitals": 2,
       "wildfire_ha": 0.0,
       "seismic_zone": "3"
     }

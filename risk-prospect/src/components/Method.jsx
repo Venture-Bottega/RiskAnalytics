@@ -20,7 +20,7 @@ export default function Method() {
             <ul>
                 <li>È un indice per orientarsi, non una classificazione ufficiale di rischio.</li>
                 <li>Le voci si confrontano tra i comuni di queste quattro regioni, non con il resto d’Italia.</li>
-                <li>Gli ospedali sono quelli con letti per malati acuti nell’elenco 2023 del Ministero della Salute (IODL 2.0), pubblici e privati accreditati. Contano solo quelli dentro il comune, non quelli vicini: per questo pesano poco.</li>
+                <li>Gli ospedali sono quelli con letti per malati acuti nell’elenco 2023 del Ministero della Salute (IODL 2.0), pubblici e privati accreditati, escluse le sedi solo psichiatriche. Contano solo quelli dentro il comune, non quelli vicini: per questo pesano poco.</li>
             </ul>
             <p className="method__src">Confini: ISTAT 2025.</p>
         </>

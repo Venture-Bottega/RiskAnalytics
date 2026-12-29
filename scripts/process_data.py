@@ -180,21 +180,28 @@ print(f"  Comuni with any fire history: {(study['wildfire_ha'] > 0).sum()}")
 
 # ── 5. Emergency Infrastructure (Ministry of Health hospitals) ────────────────
 # One row per hospital site with acute-care beds: public hospitals and accredited
-# private clinics. Sites with only rehabilitation or long-term beds are left out.
+# private clinics. Sites with only rehabilitation, long-term or psychiatric beds are
+# left out, and two entries at the same address count once.
 print("\nLoading hospitals …")
 if not os.path.exists(HOSPITALS_CSV):
     beds = pd.read_csv(SALUTE_CSV, sep=";", encoding="cp1252", dtype=str)
     beds["Subcodice"] = beds["Subcodice"].fillna("").str.strip()
     beds["acute_beds"] = beds["Totale posti letto"].astype(int)
     beds = beds[(beds["Tipo di Disciplina"] == "ACUTI") & (beds["acute_beds"] > 0)]
+    beds["general"] = beds["Descrizione disciplina"].str.strip() != "PSICHIATRIA"
     sites = beds.groupby(["Codice Regione", "Codice struttura", "Subcodice"], as_index=False).agg(
         id=("Codice Comune", "first"),
+        address=("Indirizzo", "first"),
+        general=("general", "any"),
         name=("Denominazione Struttura/Stabilimento", "first"),
         acute_beds=("acute_beds", "sum"),
     )
     sites["id"] = sites["id"].str.strip()
     sites["name"] = sites["name"].str.split().str.join(" ")
-    sites = sites[sites["id"].isin(study["id_str"])].sort_values(["id", "name"])
+    sites["address"] = sites["address"].str.upper().str.replace(r"[^A-Z0-9]", "", regex=True)
+    sites = sites[sites["general"] & sites["id"].isin(study["id_str"])]
+    sites = sites.sort_values("acute_beds", ascending=False).drop_duplicates(["id", "address"])
+    sites = sites.sort_values(["id", "name"])
     sites[["id", "name", "acute_beds"]].to_csv(HOSPITALS_CSV, index=False, lineterminator="\n")
 hospital_counts = pd.read_csv(HOSPITALS_CSV, dtype={"id": str}).groupby("id").size()
 

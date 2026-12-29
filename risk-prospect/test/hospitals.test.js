@@ -12,6 +12,18 @@ test('known hospitals are there, and small villages have none', () => {
     assert.equal(hospitals('Fagnano Alto'), 0)
 })
 
+test('psychiatric wards and double entries are not extra hospitals', () => {
+    assert.equal(hospitals('Siena'), 1)   // the psychiatric ward is inside Le Scotte
+    assert.equal(hospitals('Terni'), 1)
+    assert.equal(hospitals('Pisa'), 5)
+})
+
+test('the method page names the source', () => {
+    const { source } = JSON.parse(readFileSync(new URL('../src/data/indicators.json', import.meta.url)))
+        .find(i => i.key === 'emergencyCoverage')
+    assert.match(source, /Ministero della Salute/)
+})
+
 test('counts match the Ministry of Health list', () => {
     const list = new URL('../../data/processed/hospitals.csv', import.meta.url)
     assert.ok(existsSync(list))

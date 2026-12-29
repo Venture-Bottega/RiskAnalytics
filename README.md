@@ -185,7 +185,7 @@ RiskAnalytics/
 3. **Flood & landslide** — ISPRA PIR CSV → % population and area exposed at P3/P4 → composite index
 4. **Vulnerability** — ISPRA PIR (ISTAT 2021 base) → elderly share (>64) and youth share → weighted index
 5. **Wildfire exposure** — EFFIS MODIS shapefile → spatial join to comuni → cumulative burned ha 2016–2026 (cached)
-6. **Emergency coverage** — Ministero della Salute beds per site (1 January 2023) → sites with acute-care beds per comune → per-capita, inverted. Only hospitals inside the comune count, not those nearby; non-accredited private clinics and military hospitals are not in the source
+6. **Emergency coverage** — Ministero della Salute beds per site (1 January 2023) → sites with acute-care beds per comune (psychiatric-only sites left out, same address counted once) → per-capita, inverted. Only hospitals inside the comune count, not those nearby; non-accredited private clinics and military hospitals are not in the source
 7. **Score computation** — min-max normalise each indicator → weighted composite Priority Score
 8. **Export** — `municipalities.geojson` + `lazio_neighborhoods.json` → auto-synced to React app
 
