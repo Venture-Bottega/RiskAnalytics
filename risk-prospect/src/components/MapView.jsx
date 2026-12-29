@@ -1,8 +1,9 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { cartoTiles, BASEMAP_ATTRIBUTION } from '../utils/basemap'
 import neighborhoods from '../data/lazio_neighborhoods.json'
+import { showScore } from '../utils/describe'
 
 const dataMap = Object.fromEntries(neighborhoods.map(n => [n.id, n]))
 
@@ -22,17 +23,21 @@ function scoreToColor(score, min, max) {
     }
 }
 
-export default function MapView({ neighborhoods: data, selectedId, compareIds = new Set(), weights, onSelect, sidebarOpen = true }) {
+export default function MapView({ neighborhoods: data, selectedId, compareIds = new Set(), onSelect }) {
     const mapRef        = useRef(null)
     const mapInstanceRef = useRef(null)
     const layersRef     = useRef({})
     const scoreMapRef   = useRef({})  // id → current score
+    const marked        = useRef(new Set())  // selected and compared: hover leaves them alone
+    const lastFlown     = useRef(null)
 
     // Build score lookup from data prop
     const scores = data.map(n => n.prospectScore)
     const DATA_MIN = Math.min(...scores)
     const DATA_MAX = Math.max(...scores)
     data.forEach(n => { scoreMapRef.current[n.id] = n.prospectScore })
+
+    const [layersLoaded, setLayersLoaded] = useState(false)
 
     useEffect(() => {
         if (mapInstanceRef.current) return
@@ -73,17 +78,13 @@ export default function MapView({ neighborhoods: data, selectedId, compareIds = 
                         layersRef.current[id] = layer
 
                         const name  = feature.properties.name
-                        const ind0  = entry?.indicators?.[0]  // seismic
-                        const ind1  = entry?.indicators?.[1]  // flood
-                        const ind2  = entry?.indicators?.[2]  // wildfire
                         const zone  = entry?.infrastructure?.seismic_zone ?? '–'
 
+                        // A function, so the score follows the weights.
                         layer.bindTooltip(
-                            `<strong>${name}</strong><br/>` +
-                            `Priority Score: <b>${(scoreMapRef.current[id] ?? 0).toFixed(1)}</b><br/>` +
-                            `Seismic Zone: ${zone}` +
-                            (ind1?.value != null ? `<br/>Flood/Landslide index: ${ind1.value.toFixed(1)}` : '') +
-                            (ind2?.value != null ? `<br/>Wildfire: ${ind2.value.toFixed(0)} ha` : ''),
+                            () => `<strong>${name}</strong><br/>` +
+                                `Punteggio: <b>${showScore(scoreMapRef.current[id] ?? 0)}</b><br/>` +
+                                `Zona sismica: ${zone}`,
                             { sticky: true }
                         )
 
@@ -92,14 +93,15 @@ export default function MapView({ neighborhoods: data, selectedId, compareIds = 
                             if (neighborhood) onSelect(neighborhood)
                         })
                         layer.on('mouseover', function () {
-                            if (id !== selectedId) this.setStyle({ fillOpacity: 0.95, weight: 2 })
+                            if (!marked.current.has(id)) this.setStyle({ fillOpacity: 0.95, weight: 2 })
                         })
                         layer.on('mouseout', function () {
-                            if (id !== selectedId && !compareIds.has(id))
+                            if (!marked.current.has(id))
                                 this.setStyle({ fillOpacity: 0.78, weight: 0.7 })
                         })
                     },
                 }).addTo(map)
+                setLayersLoaded(true)
             })
     }, [])
 
@@ -115,10 +117,16 @@ export default function MapView({ neighborhoods: data, selectedId, compareIds = 
                 layer.setStyle({ fillColor: scoreToColor(score, min, max) })
             }
         })
-    }, [data])
+    }, [data, layersLoaded])
 
     // Highlight selected + compare
     useEffect(() => {
+        marked.current = new Set([selectedId, ...compareIds])
+        const target = layersRef.current[selectedId]
+        if (target && lastFlown.current !== selectedId) {
+            mapInstanceRef.current.flyToBounds(target.getBounds(), { maxZoom: 10, padding: [40, 40], duration: 1 })
+        }
+        lastFlown.current = selectedId
         Object.entries(layersRef.current).forEach(([id, layer]) => {
             if (id === selectedId) {
                 layer.setStyle({ fillOpacity: 0.97, weight: 2.5, color: '#1e2a4a' })
@@ -130,7 +138,7 @@ export default function MapView({ neighborhoods: data, selectedId, compareIds = 
                 layer.setStyle({ fillOpacity: 0.78, weight: 0.7, color: '#ffffff' })
             }
         })
-    }, [selectedId, compareIds])
+    }, [selectedId, compareIds, layersLoaded])
 
     const minScore = Math.min(...data.map(n => n.prospectScore))
     const maxScore = Math.max(...data.map(n => n.prospectScore))
@@ -138,16 +146,16 @@ export default function MapView({ neighborhoods: data, selectedId, compareIds = 
     return (
         <>
             <div ref={mapRef} style={{ width: '100%', height: '100%' }} />
-            <div className="map-legend" style={{ left: sidebarOpen ? "calc(var(--rank-width) + 16px)" : "16px" }}>
-                <div className="map-legend__title">Priority Score</div>
+            <div className="map-legend">
+                <div className="map-legend__title">Priorità di intervento</div>
                 <div className="map-legend__bar" />
                 <div className="map-legend__labels">
-                    <span style={{color:'#22a355'}}>Low Risk {minScore.toFixed(0)}</span>
-                    <span style={{color:'#c0392b'}}>High Risk {maxScore.toFixed(0)}</span>
+                    <span style={{color:'#22a355'}}>bassa {minScore.toFixed(0)}</span>
+                    <span style={{color:'#c0392b'}}>alta {maxScore.toFixed(0)}</span>
                 </div>
             </div>
             <div className={`map-hint${selectedId ? ' hidden' : ''}`}>
-                Click a comune to explore
+                Clicca un comune per aprire la scheda
             </div>
         </>
     )

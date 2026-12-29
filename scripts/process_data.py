@@ -83,8 +83,10 @@ seismic_df.columns = [c.strip() for c in seismic_df.columns]
 seismic_df["COD_ISTAT_COMUNE"] = seismic_df["COD_ISTAT_COMUNE"].astype(str).str.strip().str.zfill(6)
 
 # Zone mapping: 1=highest seismicity (score 100), 2=66, 3/3S=33, 4=0
-zone_score_map = {"1": 100, "2": 66, "3": 33, "3S": 33, "4": 0}
-seismic_df["seismic_score_raw"] = seismic_df["ZONA_SISMICA"].str.strip().map(zone_score_map).fillna(33)
+# Sub-zones and mixed zones ("2B", "1-2A") count as the most severe zone they contain,
+# which is always written first.
+zone_score_map = {"1": 100, "2": 66, "3": 33, "4": 0}
+seismic_df["seismic_score_raw"] = seismic_df["ZONA_SISMICA"].str.strip().str[0].map(zone_score_map).fillna(33)
 seismic_lookup = seismic_df.set_index("COD_ISTAT_COMUNE")["seismic_score_raw"].to_dict()
 seismic_class_lookup = seismic_df.set_index("COD_ISTAT_COMUNE")["ZONA_SISMICA"].to_dict()
 

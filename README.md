@@ -1,6 +1,6 @@
-# RiskWatch Italia
+# Dotlink Risk (RiskWatch Italia)
 
-Available at: https://urban-prospect-81u8.vercel.app/#projects
+Available at: https://risk.dotlink.ai
 
 > Civil Protection Risk Prioritization for Central Italy
 
@@ -59,10 +59,9 @@ Weights are user-adjustable in the interface — sliders recalculate scores in r
 
 ## Features
 
-### Landing page
-- Platform overview and methodology summary
-- Who it is for and what the score means
-- Contact / demo request form (submissions → private Google Sheet via Apps Script, no backend)
+### Top bar
+- The app opens on the map. The bar links the three Dotlink maps (Urban, Solar, Risk) and the Dotlink home
+- "Come funziona" explains score, weights and sources
 
 ### Interactive risk map
 - All municipalities coloured by Priority Score (green → amber → red)
@@ -163,7 +162,8 @@ RiskAnalytics/
     │   └── municipalities.geojson   # Served at runtime for map rendering
     └── src/
         ├── components/
-        │   ├── LandingPage.jsx
+        │   ├── TopBar.jsx
+        │   ├── Method.jsx
         │   ├── MapView.jsx
         │   ├── RankList.jsx
         │   ├── DetailPanel.jsx
@@ -180,7 +180,7 @@ RiskAnalytics/
 ## Data Pipeline — How It Works
 
 1. **Load boundaries** — ISTAT comuni 2025 shapefile filtered to 4 regions (~1,050 communes)
-2. **Seismic hazard** — DPC national classification CSV → zone 1/2/3/4 → score 100/66/33/0
+2. **Seismic hazard** — DPC national classification CSV → zone 1/2/3/4 → score 100/66/33/0 (sub-zones and mixed zones, such as 2B or 1-2A, count as the most severe zone they contain)
 3. **Flood & landslide** — ISPRA PIR CSV → % population and area exposed at P3/P4 → composite index
 4. **Vulnerability** — ISPRA PIR (ISTAT 2021 base) → elderly share (>64) and youth share → weighted index
 5. **Wildfire exposure** — EFFIS MODIS shapefile → spatial join to comuni → cumulative burned ha 2016–2026 (cached)
@@ -210,7 +210,7 @@ This means the processed data files in `data/processed/` must be committed after
 - No personal data collected · no user accounts · no API keys in client code
 - All source data is open and public: DPC, ISPRA, EFFIS/Copernicus, ISTAT, OpenStreetMap
 - Raw datasets (several GB total) are excluded from the repository
-- Contact form submissions go to a private Google Sheet via Apps Script
+- No contact form: only an email link
 
 ---
 
